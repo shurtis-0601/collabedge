@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   title: 'Ongoing NDIS Compliance Support | CollabEdge Solutions',
   alternates: { canonical: '/services/managed-services' },
   description:
-    'Ongoing NDIS compliance and operations support for providers in Wyndham, Melbourne and Geelong, so you stay audit ready all year. Not plan management.',
+    'Ongoing NDIS compliance and operations support for providers in Wyndham, Melbourne and Geelong, so you stay audit ready all year.',
   openGraph: {
     title: 'Managed Services: Ongoing NDIS Compliance Support | CollabEdge Solutions',
     description:
@@ -128,8 +128,8 @@ const faqs: FAQ[] = [
     a: 'Managed Services is ongoing NDIS compliance and operations support for providers. Each month we monitor and maintain your documentation, keep your document systems in order, run compliance health checks and add automation where it helps, so you stay audit ready through the year.',
   },
   {
-    q: 'Is this the same as NDIS plan management?',
-    a: 'No. Managed Services is support for providers with their compliance and operations. It does not manage participant funds or plans.',
+    q: 'What happens in the first month of Managed Services?',
+    a: 'The first month is your map and gap assessment. We review how your organisation operates today, identify gaps against the NDIS Practice Standards, and agree a monthly scope. By the end of the first month you have a clear picture of where you stand and a plan for what comes next.',
   },
   {
     q: 'How is it different from a one-off compliance project?',
@@ -212,7 +212,7 @@ export default function ManagedServicesPage() {
       <PageHero
         eyebrow="Managed Services"
         h1="Managed Services: ongoing NDIS compliance support"
-        answerBlock="Managed Services is ongoing NDIS compliance and operations support for providers, not plan management. We keep your documents, workflows and day to day processes in good order every month, so you stay audit ready all year and your team gets its time back."
+        answerBlock="Managed Services is ongoing NDIS compliance and operations support for providers. We keep your documents, workflows and day to day processes in good order every month, so you stay audit ready all year and your team gets its time back."
         ctaLabel="Book a Free Consultation"
         ctaHref="/appt"
       />
