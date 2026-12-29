@@ -12,10 +12,10 @@ export const metadata: Metadata = {
   alternates: { canonical: '/services/ndis-compliance-audit/sil-registration' },
   title: 'SIL Registration Support | CollabEdge Solutions',
   description:
-    'NDIS SIL Registration support for Australian providers. $2,000 flat fee, 10 spots available, with a micro-provider concession available.',
+    'NDIS SIL Registration support for Australian providers. $2,000 flat fee, senior-led, with a micro-provider concession available.',
   openGraph: {
     title: 'SIL Registration Support | CollabEdge Solutions',
-    description: 'Get SIL registered with senior-led support. $2,000. Limited spots.',
+    description: 'Get SIL registered with senior-led support. $2,000.',
     url: 'https://www.collabedgesolutions.com.au/services/ndis-compliance-audit/sil-registration',
     images: [{ url: '/opengraph-image', width: 1200, height: 630 }],
     type: 'website',
@@ -44,7 +44,7 @@ const serviceSchema = {
     '@type': 'Offer',
     price: '2000',
     priceCurrency: 'AUD',
-    availability: 'https://schema.org/LimitedAvailability',
+    availability: 'https://schema.org/InStock',
   },
 }
 
@@ -60,10 +60,6 @@ const silFaqs: FAQ[] = [
   {
     q: 'Do you guarantee registration approval?',
     a: 'No registration support provider can guarantee Commission approval, as that decision sits with the NDIS Commission. CollabEdge Solutions ensures your documentation meets the required standard before submission.',
-  },
-  {
-    q: 'What happens after the 10 spots are filled?',
-    a: 'Once this round is filled, you can register interest for the next round. Spots are limited to ensure each provider receives direct, senior-led attention.',
   },
 ]
 
@@ -139,25 +135,21 @@ export default function SILRegistrationPage() {
       <section className="bg-navy pt-8 pb-16 px-5 sm:px-10 text-center">
         <div className="max-w-[720px] mx-auto">
           <FadeIn variant="fadeUp">
-            <div className="inline-flex items-center gap-2 bg-gold/10 border border-gold/30 rounded-full px-4 py-1.5 mb-6">
-              <Clock size={13} className="text-gold" />
-              <span className="text-[13px] font-semibold text-brand-goldDark">10 spots available this round</span>
-            </div>
             <span className="text-[13px] font-semibold tracking-[.16em] uppercase text-brand-goldDark/80 mb-3 block">
               SIL Registration Support
             </span>
             <h1 className="text-[26px] md:text-[40px] font-bold text-white tracking-tight leading-[1.1] mb-5">
-              Get SIL registered.{' '}
-              <span className="text-brand-goldDark">$2,000.</span>
+              Get registered now{' '}
+              <span className="text-brand-goldDark">for less.</span>
             </h1>
             <p className="text-[16px] text-[#D1D5DB] leading-relaxed max-w-[540px] mx-auto mb-8">
               Senior-led support to get your Supported Independent Living registration documentation right the first time, without the back and forth that usually comes with it.
             </p>
             <a
-              href="/appt"
+              href="/services/managed-services"
               className="inline-flex items-center gap-2 bg-gold text-navy text-[14px] font-bold rounded-lg px-7 py-3.5 hover:bg-gold/90 transition-colors"
             >
-              Secure Your Spot
+              Explore Managed Services
               <ArrowRight size={14} />
             </a>
             <p className="text-[13px] text-[#9CA3AF] mt-4">
@@ -265,10 +257,10 @@ export default function SILRegistrationPage() {
                 </p>
               </div>
               <a
-                href="/appt"
+                href="/services/managed-services"
                 className="inline-flex items-center gap-2 bg-gold text-navy text-[14px] font-bold rounded-lg px-5 py-3 hover:bg-gold/90 transition-colors whitespace-nowrap flex-shrink-0"
               >
-                Check Eligibility
+                Explore Managed Services
                 <ArrowRight size={13} />
               </a>
             </div>
@@ -319,16 +311,16 @@ export default function SILRegistrationPage() {
         <div className="max-w-[600px] mx-auto">
           <FadeIn variant="fadeUp">
             <h2 className="text-[26px] font-bold text-white tracking-tight mb-4 leading-snug">
-              10 spots. Senior-led. $2,000.
+              Senior-led. $2,000.
             </h2>
             <p className="text-[16px] text-[#D1D5DB] leading-relaxed mb-8">
-              Book your free consultation now to secure your place in this round.
+              SIL registration done right, then ongoing compliance support to keep you audit ready all year.
             </p>
             <a
-              href="/appt"
+              href="/services/managed-services"
               className="inline-flex items-center gap-2 bg-gold text-navy text-[14px] font-bold rounded-lg px-7 py-3.5 hover:bg-gold/90 transition-colors"
             >
-              Secure Your Spot
+              Explore Managed Services
               <ArrowRight size={14} />
             </a>
           </FadeIn>
