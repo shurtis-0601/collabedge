@@ -7,6 +7,7 @@ import GoldRuleAnimated from '@/components/ui/GoldRuleAnimated'
 import Eyebrow from '@/components/ui/Eyebrow'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/contact' },
   title: 'Contact Us | CollabEdge Solutions',
   description:
     'Get in touch with CollabEdge Solutions. Reach us by email, phone, or book a free 30-minute consultation with Sinclair Hurtis.',
@@ -28,7 +29,7 @@ const schema = {
   mainEntity: {
     '@type': 'ProfessionalService',
     name: 'CollabEdge Solutions',
-    telephone: '0426464442',
+    telephone: '+61426464442',
     email: 'sinclair@collabedgesolutions.com.au',
     address: {
       '@type': 'PostalAddress',
@@ -108,13 +109,13 @@ export default function ContactPage() {
               </a>
 
               <a
-                href="tel:0426464442"
+                href="tel:+61426464442"
                 className="flex items-center gap-3 text-[14px] text-slate hover:text-brand-goldLight transition-colors group"
               >
                 <div className="w-8 h-8 rounded-full bg-gold/10 flex items-center justify-center group-hover:bg-gold/20 transition-colors flex-shrink-0">
                   <Phone size={14} className="text-gold" />
                 </div>
-                0426 464 442
+                +61 426 464 442
               </a>
 
               <div className="flex items-center gap-3 text-[14px] text-slate">
@@ -141,7 +142,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="text-[14px] font-semibold text-text-dark mb-1">{step.heading}</p>
-                      <p className="text-[14px] text-slate leading-relaxed">{step.body}</p>
+                      <p className="text-[16px] text-slate leading-relaxed">{step.body}</p>
                     </div>
                   </div>
                 </FadeIn>
@@ -194,10 +195,10 @@ export default function ContactPage() {
             <GoldRuleAnimated />
             <Eyebrow>Who You Will Work With</Eyebrow>
             <h3 className="text-[20px] font-bold text-text-dark mb-4 leading-snug tracking-tight">
-              Every consultation is with a senior practitioner. No hand-offs.
+              Every consultation is with a senior consultant. No hand-offs.
             </h3>
             <p className="text-[16px] text-slate leading-relaxed mb-5">
-              Sinclair Hurtis brings 30+ years of Fortune 500 experience across Citibank, Singtel, NAB, and the Victorian Department of Health. He actively coordinates NDIS participants through My Ability Services, testing every solution in a live environment before recommending it.
+              Sinclair Hurtis brings 30+ years of large enterprise experience across Citibank Singapore, Singtel, NAB, and the Victorian Department of Health. He actively coordinates NDIS participants through My Ability Services, testing every solution in a live environment before recommending it.
             </p>
 
             <div className="flex gap-8 pt-5 border-t border-border">
@@ -211,7 +212,7 @@ export default function ContactPage() {
               </div>
               <div>
                 <span className="text-[22px] font-extrabold text-text-dark leading-none block">Active</span>
-                <span className="text-[13px] text-slate uppercase tracking-wider mt-1 block">NDIS Practitioner</span>
+                <span className="text-[13px] text-slate uppercase tracking-wider mt-1 block">NDIS Support Coordinator</span>
               </div>
             </div>
           </FadeIn>

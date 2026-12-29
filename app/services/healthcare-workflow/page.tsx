@@ -12,7 +12,8 @@ import FAQAccordion, { type FAQ } from '@/components/sections/FAQAccordion'
 
 export const metadata: Metadata = {
   title: 'Healthcare Workflow Automation | CollabEdge Solutions',
-  description: 'Workflow automation for NDIS providers and healthcare operators using Microsoft 365 and Google Workspace. Reduce manual admin without new platforms. Senior-led.',
+  alternates: { canonical: '/services/healthcare-workflow' },
+  description: 'Workflow automation complemented by AI for NDIS providers and healthcare operators, using Microsoft 365 or Google Workspace. Wyndham, Melbourne and Geelong.',
   openGraph: {
     title: 'Healthcare Workflow Automation | CollabEdge Solutions',
     description: 'Remove manual effort from day-to-day operations using tools you already own.',
@@ -174,7 +175,7 @@ export default function HealthcareWorkflowPage() {
                     <item.icon size={18} className="text-gold" />
                   </div>
                   <h3 className="text-[18px] font-bold text-text-dark mb-2">{item.title}</h3>
-                  <p className="text-[14px] text-slate leading-relaxed">{item.desc}</p>
+                  <p className="text-[16px] text-slate leading-relaxed">{item.desc}</p>
                 </div>
               </FadeIn>
             ))}
@@ -233,7 +234,7 @@ export default function HealthcareWorkflowPage() {
                 <div>
                   <span className="text-[32px] font-bold text-brand-goldLight/40 block mb-2">{item.step}</span>
                   <h3 className="text-[18px] font-bold text-text-dark mb-2">{item.title}</h3>
-                  <p className="text-[14px] text-slate leading-relaxed">{item.desc}</p>
+                  <p className="text-[16px] text-slate leading-relaxed">{item.desc}</p>
                 </div>
               </FadeIn>
             ))}

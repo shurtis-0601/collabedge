@@ -8,6 +8,7 @@ import GoldRuleAnimated from '@/components/ui/GoldRuleAnimated'
 import FAQAccordion, { FAQ } from '@/components/sections/FAQAccordion'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/services/digital' },
   title: 'Digital Services for Small Business | CollabEdge Solutions',
   description:
     'Websites, AI agents, CRM automation, and data analytics for NDIS providers and small businesses. Senior-led, practical, and cost-conscious.',
@@ -182,7 +183,7 @@ export default function DigitalServicesPage() {
                     <service.icon size={18} className="text-gold" />
                   </div>
                   <h3 className="text-[18px] font-bold text-text-dark mb-3">{service.title}</h3>
-                  <p className="text-[14px] text-slate leading-relaxed">{service.body}</p>
+                  <p className="text-[16px] text-slate leading-relaxed">{service.body}</p>
                 </div>
               </FadeIn>
             ))}
@@ -249,7 +250,7 @@ export default function DigitalServicesPage() {
                     {item.step}
                   </span>
                   <h3 className="text-[18px] font-bold text-white mb-2">{item.title}</h3>
-                  <p className="text-[14px] text-[#D1D5DB] leading-relaxed">{item.body}</p>
+                  <p className="text-[16px] text-[#D1D5DB] leading-relaxed">{item.body}</p>
                 </div>
               </FadeIn>
             ))}

@@ -10,13 +10,14 @@ import { getPublishedArticles, formatDate, SERIES, REFORM_SERIES, Article } from
 export const revalidate = 3600
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/resources' },
   title: 'Resources | CollabEdge Solutions',
   description:
-    'Practical articles and guides for NDIS providers and Australian small businesses. Productivity, compliance, data and AI, written by an active practitioner.',
+    'Practical articles and guides for NDIS providers and Australian small businesses. Productivity, compliance, data and AI, written by an active Support Coordinator.',
   openGraph: {
     title: 'Resources | CollabEdge Solutions',
     description:
-      'Practical articles and guides for NDIS providers and Australian small businesses, written by an active practitioner.',
+      'Practical articles and guides for NDIS providers and Australian small businesses, written by an active Support Coordinator.',
     url: 'https://www.collabedgesolutions.com.au/resources',
     images: [{ url: '/opengraph-image', width: 1200, height: 630 }],
     type: 'website',
@@ -53,7 +54,7 @@ function ArticleCard({ article, dark }: { article: Article; dark?: boolean }) {
         <h3 className={`text-[18px] font-bold mb-2 leading-snug ${dark ? 'text-white' : 'text-text-dark'}`}>
           {article.title}
         </h3>
-        <p className={`text-[14px] leading-relaxed mb-4 ${dark ? 'text-[#D1D5DB]' : 'text-slate'}`}>
+        <p className={`text-[16px] leading-relaxed mb-4 ${dark ? 'text-[#D1D5DB]' : 'text-slate'}`}>
           {article.description.length > 150
             ? article.description.slice(0, article.description.lastIndexOf(' ', 150)) + '...'
             : article.description}
@@ -87,7 +88,7 @@ export default function ResourcesPage() {
               Resources
             </span>
             <h1 className="text-[34px] md:text-[40px] font-bold text-white tracking-tight leading-[1.15] mb-5 max-w-[680px]">
-              Practical Guidance, Written by Practitioners
+              Practical Guidance from People Active in NDIS
             </h1>
             <p className="text-[16px] text-[#D1D5DB] leading-relaxed max-w-[620px]">
               Articles and guides on NDIS productivity, compliance, data and AI. No theory for the sake of it. Everything here comes from work we do every week.

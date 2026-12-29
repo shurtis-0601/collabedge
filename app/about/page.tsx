@@ -12,13 +12,14 @@ import GoldRuleAnimated from '@/components/ui/GoldRuleAnimated'
 import AnimatedCounter from '@/components/ui/AnimatedCounter'
 
 export const metadata: Metadata = {
-  title: 'About CollabEdge Solutions | Melbourne Consulting Firm',
+  title: 'About CollabEdge Solutions | Wyndham and Melbourne',
+  alternates: { canonical: '/about' },
   description:
-    'CollabEdge Solutions is a Melbourne consulting firm founded by Sinclair Hurtis, with 30+ years Fortune 500 experience in NDIS and enterprise technology.',
+    'CollabEdge Solutions is a Wyndham based consulting firm founded by Sinclair Hurtis, an active Support Coordinator with 30+ years of large enterprise experience.',
   openGraph: {
     title: 'About CollabEdge Solutions',
     description:
-      'Practitioner-led consulting for Australian NDIS providers and Asia Pacific enterprises. We start with what you already have.',
+      'Consulting led by an active Support Coordinator for Australian NDIS providers and Asia Pacific enterprises. We start with what you already have.',
     url: 'https://www.collabedgesolutions.com.au/about',
     images: [{ url: '/opengraph-image', width: 1200, height: 630 }],
     type: 'website',
@@ -63,20 +64,53 @@ const services = [
 const checklist = [
   'Every engagement is senior-led, with no hand-offs',
   'We start with what you already have',
-  'Practitioner-tested before it reaches you',
+  'Tested in live NDIS work before it reaches you',
   'Transparent pricing, published on our site',
   'Honest recommendations backed by cost benefit analysis, not sales pitches',
   'Active NDIS coordinator, not just a consultant',
-  'Fortune 500 methods applied to SME budgets',
+  'Large enterprise methods applied to SME budgets',
   'Melbourne-based, Australia-wide delivery',
   'Victorian Government registered supplier',
+]
+
+const coreValues = [
+  {
+    letter: 'C',
+    title: 'Clarity',
+    body: 'We simplify compliance and cut through jargon so your team can focus on care and outcomes.',
+  },
+  {
+    letter: 'O',
+    title: 'Openness',
+    body: 'We tell you what will and will not work, backed by cost benefit, not sales pitches.',
+  },
+  {
+    letter: 'L',
+    title: 'Leverage',
+    body: 'We get more from the software you already own before suggesting anything new.',
+  },
+  {
+    letter: 'L',
+    title: 'Live Practice',
+    body: 'Every approach is tested in live NDIS work before we recommend it.',
+  },
+  {
+    letter: 'A',
+    title: 'Automation, with Care',
+    body: 'We take repetitive admin off your team, complemented by AI where it genuinely helps, and protect privacy while we do.',
+  },
+  {
+    letter: 'B',
+    title: 'Bridging',
+    body: 'We connect large enterprise know-how with local delivery in Wyndham, Melbourne, Geelong and across Asia Pacific.',
+  },
 ]
 
 const team = [
   {
     name: 'Sinclair Hurtis',
     role: 'Founder and Principal Consultant',
-    bio: '30+ years Fortune 500. Active NDIS coordinator. Leads every engagement.',
+    bio: '30+ years in large enterprise. Active Support Coordinator. Leads every engagement.',
     icon: Award,
     href: '/about/sinclair-hurtis',
   },
@@ -114,7 +148,7 @@ export default function AboutPage() {
       {/* 2. Hero */}
       <PageHero
         eyebrow="About Us"
-        h1="Built by a practitioner. Tested in the field."
+        h1="Built by an active Support Coordinator. Tested in the field."
         answerBlock="CollabEdge Solutions is a Melbourne-based operational consulting and digital transformation firm. We work with NDIS providers, healthcare operators, and Asia Pacific enterprises to simplify operations, automate workflows, and implement technology that actually fits."
       />
 
@@ -127,7 +161,7 @@ export default function AboutPage() {
               An Operational Consulting and Technology Firm
             </h2>
             <p className="text-[16px] text-slate leading-relaxed mb-8 max-w-[680px]">
-              CollabEdge Solutions is an Australian and Asia Pacific operational consulting and technology firm founded by Sinclair Hurtis, operating across two complementary missions.
+              CollabEdge Solutions is an Australian and Asia Pacific operational consulting and technology firm founded by Sinclair Hurtis, operating across two complementary service areas.
             </p>
           </FadeIn>
 
@@ -139,7 +173,7 @@ export default function AboutPage() {
                   Healthcare &amp; NDIS
                 </span>
                 <p className="text-[16px] text-slate leading-relaxed">
-                  We support NDIS providers and healthcare organisations with compliance, AI-powered workflow automation, and practical advisory.
+                  We support NDIS providers and healthcare organisations with compliance, workflow automation complemented by AI, and practical advisory.
                 </p>
               </div>
             </FadeIn>
@@ -158,7 +192,7 @@ export default function AboutPage() {
 
           <FadeIn variant="fadeUp" delay={200}>
             <p className="text-[16px] font-medium text-text-dark leading-relaxed mb-6 max-w-[680px]">
-              Every engagement is senior-led, practitioner-tested, and built around what is right for your organisation.
+              Every engagement is senior-led, tested in live NDIS work, and built around what is right for your organisation.
             </p>
           </FadeIn>
 
@@ -166,7 +200,7 @@ export default function AboutPage() {
             {[
               {
                 icon: Users,
-                title: 'Practitioner-Led',
+                title: 'Active in NDIS Every Day',
                 body: 'Sinclair actively coordinates NDIS participants through My Ability Services, testing every solution in a live environment before recommending it to clients.',
               },
               {
@@ -176,7 +210,7 @@ export default function AboutPage() {
               },
               {
                 icon: TrendingUp,
-                title: 'Fortune 500 Depth, Applied at Any Scale',
+                title: 'Large Enterprise Depth, Applied at Any Scale',
                 body: '30+ years across Citibank Singapore, Singtel, NAB, and the Victorian Department of Health, delivered from within global System Integrators and end client environments alike. That dual perspective, business and IT, functional and technical, is applied to the specific challenges of Australian healthcare providers and growing businesses across Asia Pacific.',
               },
             ].map((card, i) => (
@@ -186,7 +220,67 @@ export default function AboutPage() {
                     <card.icon size={20} className="text-gold" />
                   </div>
                   <h3 className="text-[18px] font-bold text-text-dark mb-2">{card.title}</h3>
-                  <p className="text-[14px] text-slate leading-relaxed">{card.body}</p>
+                  <p className="text-[16px] text-slate leading-relaxed">{card.body}</p>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 3b. Vision, mission and values */}
+      <section className="bg-offwhite py-16 px-5 sm:px-10">
+        <div className="max-w-[1000px] mx-auto">
+          <FadeIn variant="fadeUp">
+            <GoldRuleAnimated />
+            <h2 className="text-[26px] font-bold text-text-dark tracking-tight mb-4 leading-snug">
+              Collaboration Is How We Give You the Edge
+            </h2>
+            <p className="text-[16px] text-slate leading-relaxed mb-4 max-w-[680px]">
+              Productivity is my passion, and collaboration is how I deliver it. We build, we validate, and we succeed together. That is the <span className="font-semibold text-brand-goldLight">&apos;edge&apos;</span> in CollabEdge.
+            </p>
+            <p className="text-[16px] text-slate leading-relaxed mb-10 max-w-[680px]">
+              Every engagement is a collaboration with you, your team and the specialists involved, so you finish with a clearer, stronger organisation.
+            </p>
+          </FadeIn>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-14">
+            <FadeIn variant="fadeUp">
+              <div className="border-l-2 border-gold pl-6 h-full">
+                <span className="text-[13px] font-semibold tracking-[.16em] uppercase text-slate block mb-2">
+                  Our Vision
+                </span>
+                <p className="text-[16px] text-text-dark leading-relaxed">
+                  To remove the friction between complex technology and everyday operations, so organisations of every size can focus on growth, human connection and care.
+                </p>
+              </div>
+            </FadeIn>
+            <FadeIn variant="fadeUp" delay={120}>
+              <div className="border-l-2 border-gold pl-6 h-full">
+                <span className="text-[13px] font-semibold tracking-[.16em] uppercase text-slate block mb-2">
+                  Our Mission
+                </span>
+                <p className="text-[16px] text-text-dark leading-relaxed">
+                  To bridge large enterprise discipline and on the ground reality. We work alongside you and the specialists you need to simplify compliance, automate repetitive work with the software you already own complemented by AI, and handle sensitive data with care, so you have the edge.
+                </p>
+              </div>
+            </FadeIn>
+          </div>
+
+          <FadeIn variant="fadeUp">
+            <h2 className="text-[26px] font-bold text-text-dark tracking-tight mb-8 leading-snug">
+              Six Values That Spell COLLAB
+            </h2>
+          </FadeIn>
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5">
+            {coreValues.map((value, i) => (
+              <FadeIn key={i} variant="fadeUp" delay={(i % 3) * 100}>
+                <div className="bg-white rounded-xl p-6 border border-border h-full hover:-translate-y-[2px] hover:shadow-sm transition-all duration-200">
+                  <span className="font-serif text-[40px] leading-none text-brand-goldLight block mb-3" aria-hidden="true">
+                    {value.letter}
+                  </span>
+                  <h3 className="text-[18px] font-bold text-text-dark mb-2">{value.title}</h3>
+                  <p className="text-[16px] text-slate leading-relaxed">{value.body}</p>
                 </div>
               </FadeIn>
             ))}
@@ -239,7 +333,7 @@ export default function AboutPage() {
           <AnimatedCounter value="30+" label="Years experience" dark={false} />
           <AnimatedCounter value="100%" label="Senior-led" dark={false} />
           <AnimatedCounter value="2" label="Service pillars" dark={false} />
-          <AnimatedCounter value="Active" label="NDIS practitioner" dark={false} />
+          <AnimatedCounter value="Active" label="NDIS Support Coordinator" dark={false} />
         </div>
       </section>
 
@@ -249,10 +343,10 @@ export default function AboutPage() {
           <FadeIn variant="slideRight">
             <GoldRuleAnimated />
             <h2 className="text-[26px] font-bold text-text-dark tracking-tight mb-4 leading-snug">
-              Boutique Accountability, Fortune 500 Depth
+              Boutique Accountability, Large Enterprise Depth
             </h2>
             <p className="text-[16px] text-slate leading-relaxed mb-8 max-w-[680px]">
-              CollabEdge Solutions combines Fortune 500 experience with boutique accountability. Every engagement is led by the same senior practitioner who assessed your situation, with no hand-offs to junior staff. We recommend what simplifies your operation, not what pays us the most.
+              CollabEdge Solutions combines large enterprise experience with boutique accountability. Every engagement is led by the same senior consultant who assessed your situation, with no hand-offs to junior staff. We recommend what simplifies your operation, not what pays us the most.
             </p>
           </FadeIn>
 
@@ -261,7 +355,7 @@ export default function AboutPage() {
               <FadeIn key={i} variant="fadeUp" delay={i * 60}>
                 <div className="flex items-start gap-3 bg-white rounded-lg p-4 border border-border hover:border-gold/30 hover:shadow-sm transition-all duration-200">
                   <CheckCircle size={16} className="text-gold flex-shrink-0 mt-0.5" />
-                  <span className="text-[14px] text-text-body leading-relaxed">{item}</span>
+                  <span className="text-[16px] text-text-body leading-relaxed">{item}</span>
                 </div>
               </FadeIn>
             ))}
@@ -301,7 +395,7 @@ export default function AboutPage() {
             <h2 className="text-[26px] font-bold text-text-dark tracking-tight mb-2 leading-snug">
               The Team Behind Every Engagement
             </h2>
-            <p className="text-[14px] text-slate mb-8 max-w-[540px]">
+            <p className="text-[16px] text-slate mb-8 max-w-[540px]">
               CollabEdge Solutions is senior-led and supported by a small team of specialists and strategic advisors, not a large agency where you never know who you will work with.
             </p>
           </FadeIn>
@@ -320,7 +414,7 @@ export default function AboutPage() {
                   <span className="text-[13px] font-semibold text-brand-goldLight uppercase tracking-wider block mb-3">
                     {member.role}
                   </span>
-                  <p className="text-[14px] text-slate leading-relaxed">{member.bio}</p>
+                  <p className="text-[16px] text-slate leading-relaxed">{member.bio}</p>
                 </a>
               </FadeIn>
             ))}
@@ -345,10 +439,10 @@ export default function AboutPage() {
           <FadeIn variant="fadeUp">
             <GoldRuleAnimated />
             <span className="text-[13px] font-semibold tracking-[.16em] uppercase text-brand-goldDark/80 mb-2 block">
-              Our Dual Mission
+              Two Service Pillars
             </span>
             <h2 className="text-[26px] font-bold text-white tracking-tight mb-10 leading-snug">
-              Our Dual Mission
+              Two Ways We Work
             </h2>
           </FadeIn>
 
@@ -364,8 +458,8 @@ export default function AboutPage() {
                 <h3 className="text-[18px] font-bold text-white mb-3 leading-snug">
                   Healthcare and NDIS Solutions
                 </h3>
-                <p className="text-[14px] text-[#D1D5DB] leading-relaxed mb-5">
-                  Supporting NDIS providers and healthcare operators with compliance, workflow automation, document governance, and AI-powered tools, built on the systems they already have.
+                <p className="text-[16px] text-[#D1D5DB] leading-relaxed mb-5">
+                  Supporting NDIS providers and healthcare operators with compliance, document governance, and workflow automation complemented by AI, built on the systems they already have.
                 </p>
                 <a
                   href="/services/ndis-compliance-audit"
@@ -387,7 +481,7 @@ export default function AboutPage() {
                 <h3 className="text-[18px] font-bold text-white mb-3 leading-snug">
                   Enterprise Partnerships
                 </h3>
-                <p className="text-[14px] text-[#D1D5DB] leading-relaxed mb-5">
+                <p className="text-[16px] text-[#D1D5DB] leading-relaxed mb-5">
                   Delivering specialist enterprise technology through selected partnerships, including SHIELD voice fraud prevention, Dynamic Netsoft for Microsoft Dynamics 365 property solutions, Property Automate for property operations technology, and NewGen Consulting for the Zoho ecosystem, with advisory and implementation included across Australia and Asia Pacific.
                 </p>
                 <a
