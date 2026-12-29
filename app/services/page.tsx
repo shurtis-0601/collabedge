@@ -59,7 +59,7 @@ const healthcareServices = [
     icon: Shield,
     title: 'NDIS Compliance and Audit',
     desc: 'Compliance documentation, audit readiness, and governance frameworks built to withstand scrutiny.',
-    price: 'From $2,500',
+    price: 'From $1,950',
     href: '/services/ndis-compliance-audit',
   },
   {

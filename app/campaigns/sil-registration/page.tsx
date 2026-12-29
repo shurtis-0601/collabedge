@@ -8,7 +8,7 @@ import FAQAccordion, { FAQ } from '@/components/sections/FAQAccordion'
 const faqs: FAQ[] = [
   {
     q: 'How much does SIL registration cost?',
-    a: 'The NDIS Commission itself charges nothing to submit your registration application. Your independent audit and your insurance are paid separately, directly to those providers. CollabEdge\'s documentation and registration support starts from $2,000, with the exact scope confirmed once we understand your situation.',
+    a: 'The NDIS Commission itself charges nothing to submit your registration application. Your independent audit and your insurance are paid separately, directly to those providers. CollabEdge\'s documentation and registration support starts from $1,950 plus GST, with the exact scope confirmed once we understand your situation.',
   },
   {
     q: 'Why does this cost less than other registration services?',
@@ -27,7 +27,7 @@ const faqs: FAQ[] = [
 export const metadata: Metadata = {
   title: 'Get Registered Before the Deadline Closes | CollabEdge Solutions',
   description:
-    'SIL registration support for unregistered NDIS providers. AI-assisted documentation, staged and audit ready, starting from $2,000.',
+    'SIL registration support for unregistered NDIS providers. AI-assisted documentation, staged and audit ready, starting from $1,950 plus GST.',
   robots: { index: false, follow: false },
 }
 
@@ -51,7 +51,7 @@ export default function SILRegistrationCampaignPage() {
             <a href="/appt" className="btn-gold">Book a Free 30 Minute Conversation</a>
 
             <div className="mt-8 inline-flex flex-col border border-[#E6B85C]/50 rounded-lg px-6 py-5 bg-[#E6B85C]/[0.06]">
-              <span className="text-[38px] font-extrabold text-[#E6B85C] leading-none tracking-tight">From $2,000</span>
+              <span className="text-[38px] font-extrabold text-[#E6B85C] leading-none tracking-tight">From $1,950</span>
               <span className="text-[16px] text-[#D1D5DB] mt-2 max-w-[360px] leading-relaxed">
                 Registration support and documentation. Exact scope confirmed after we understand your situation.
               </span>
@@ -84,7 +84,7 @@ export default function SILRegistrationCampaignPage() {
               Why This Costs Less and Takes Less Time
             </h2>
             <p className="text-[16px] text-[#D1D5DB] leading-relaxed max-w-[680px]">
-              Most SIL documentation services still hand you static Word documents, difficult to navigate, harder to keep current, and priced like it. We build your documentation using AI-assisted tools, which means faster turnaround and lower cost without cutting corners on what an auditor actually needs to see. Registration support starts from $2,000, with the exact scope confirmed after we understand your situation.
+              Most SIL documentation services still hand you static Word documents, difficult to navigate, harder to keep current, and priced like it. We build your documentation using AI-assisted tools, which means faster turnaround and lower cost without cutting corners on what an auditor actually needs to see. Registration support starts from $1,950 plus GST, with the exact scope confirmed after we understand your situation.
             </p>
           </FadeIn>
         </div>
