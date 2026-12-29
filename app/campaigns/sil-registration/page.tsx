@@ -8,11 +8,11 @@ import FAQAccordion, { FAQ } from '@/components/sections/FAQAccordion'
 const faqs: FAQ[] = [
   {
     q: 'How much does NDIS registration support cost?',
-    a: 'The NDIS Commission charges nothing to submit your registration application. Your approved quality auditor fee and insurance are paid separately and directly. CollabEdge documentation and registration support starts from $1,950 plus GST, with the exact scope confirmed once we understand your situation. If you have been quoted more elsewhere, bring us that quote.',
+    a: 'The NDIS Commission charges nothing to submit your registration application. Your approved quality auditor fee and insurance are paid separately and directly. CollabEdge documentation and registration support starts from $1,950 plus GST, with the exact scope confirmed once we understand your situation. If you have a written quote from an Australian consultant for the same scope and have been quoted more, bring it to us and we will aim to beat it.',
   },
   {
     q: 'Why should I get other quotes first?',
-    a: 'We encourage it. We operate lean and use AI to work efficiently, which means our costs are lower than a traditional documentation provider. We are confident that when you compare, we will offer you a better price for the same standard of work. Shop around, then come back to us.',
+    a: 'We encourage it. We operate lean and use AI to work efficiently, which means our costs are lower than a traditional documentation provider. If you have a written quote from an Australian consultant for the same scope and it is higher than ours, bring it to us and we will aim to beat it. Shop around, then come back to us.',
   },
   {
     q: 'Why does this cost less than other registration services?',
@@ -31,7 +31,7 @@ const faqs: FAQ[] = [
 export const metadata: Metadata = {
   title: 'NDIS Registration Support for Unregistered Providers | CollabEdge Solutions',
   description:
-    'NDIS registration support for unregistered providers. Get other quotes first. We will beat any price. From $1,950 plus GST, AI-assisted and senior-led.',
+    'NDIS registration support for providers navigating NDIS changes. Get other quotes first. Bring us your written quote and we will aim to beat it. From $1,950 plus GST, AI-assisted and senior-led.',
   robots: { index: false, follow: false },
 }
 
@@ -44,13 +44,13 @@ export default function SILRegistrationCampaignPage() {
           <FadeIn variant="fadeUp">
             <div className="w-9 h-[2px] bg-gold mb-4" />
             <span className="text-[13px] font-semibold tracking-[.16em] uppercase text-brand-goldDark/80 mb-3 block">
-              For Unregistered NDIS Providers
+              For Providers Navigating NDIS Registration
             </span>
             <h1 className="text-[34px] md:text-[44px] font-bold text-white tracking-tight leading-[1.15] mb-5 max-w-[720px]">
-              Register now, or the NDIS will decide for you.
+              NDIS registration is changing. Get ready before it affects you.
             </h1>
             <p className="text-[16px] text-[#D1D5DB] leading-relaxed max-w-[640px] mb-8">
-              The NDIS is not getting simpler. Registration requirements are tightening, the NDIS Commission is increasing provider scrutiny, and unregistered providers are operating with a narrowing participant base and growing risk. SIL is now its own registration group. Other supports are following the same direction. If you are still unregistered, the cost of waiting is higher than the cost of acting.
+              The NDIS is not getting simpler. Registration requirements are evolving, the NDIS Commission is increasing provider scrutiny, and some providers are finding their participant base narrowing as a result. SIL became its own registration group in mid-2026. Other supports may follow. If registration applies to your services, acting early is better than acting late.
             </p>
             <a href="/appt" className="btn-gold">Book a Free 30 Minute Conversation</a>
 
@@ -70,13 +70,13 @@ export default function SILRegistrationCampaignPage() {
           <FadeIn variant="fadeUp">
             <GoldRuleAnimated />
             <h2 className="text-[26px] font-bold text-text-dark tracking-tight mb-5 leading-snug">
-              The NDIS has changed. Unregistered is a riskier position than it was.
+              The NDIS is changing. Some providers need to take note.
             </h2>
             <p className="text-[16px] text-slate leading-relaxed max-w-[680px] mb-4">
-              Unregistered providers can only support self-managed and plan-managed participants. As the NDIS Commission increases oversight and more participants move to agency-managed funding, the unregistered pool is shrinking. Registration opens your business to every participant, not just those managing their own plans.
+              Providers who are not registered can only support self-managed and plan-managed participants. As the NDIS Commission increases oversight and more participants move to agency-managed funding, that pool may narrow further for some supports. Registration opens your business to every participant, not just those managing their own plans.
             </p>
             <p className="text-[16px] text-slate leading-relaxed max-w-[680px]">
-              SIL became its own registration group in mid-2026, with a registration deadline that has now passed. Providers who have not yet registered for the supports they deliver are operating outside the framework the NDIS Commission is enforcing. The question is not whether to register. It is how quickly you can get it done.
+              SIL became its own registration group in mid-2026, with a registration deadline that has now passed. If you are delivering SIL or other supports that have recently moved into their own registration groups, it is worth confirming your registration status and what documentation you would need to meet the standard.
             </p>
           </FadeIn>
         </div>
@@ -109,7 +109,7 @@ export default function SILRegistrationCampaignPage() {
               Most documentation providers charge more because they carry more overhead. We operate lean by design, and we use AI to work efficiently on documentation that used to take far longer to produce. The time savings go into lower prices, not bigger margins.
             </p>
             <p className="text-[16px] text-slate leading-relaxed max-w-[680px]">
-              If you have been quoted more for the same scope elsewhere, bring us that quote. We will give you a better price for work that meets the same standard. We are not the cheapest option because we cut corners. We are more affordable because we have built a better way to work.
+              If you have been quoted more for the same scope, bring us your written quote from an Australian consultant. We will aim to beat it for work that meets the same standard. We are not the most affordable option because we cut corners. We are more affordable because we have built a better way to work.
             </p>
           </FadeIn>
         </div>
