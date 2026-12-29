@@ -69,7 +69,7 @@ const analyticsFaqs: FAQ[] = [
   },
   {
     q: 'What does this actually cost?',
-    a: 'It depends on scope, which is why we define it upfront rather than pricing blind. You will see the investment and the reporting outcome side by side before deciding anything.',
+    a: 'Data Map and Gap engagements start from $2,500 plus GST. The final scope is confirmed upfront, so you see the investment and the reporting outcome side by side before deciding anything. Book a free 30 minute conversation and we will confirm the quote.',
   },
   {
     q: 'Do you build a one off report or an ongoing dashboard?',

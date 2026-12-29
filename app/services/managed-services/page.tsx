@@ -118,7 +118,7 @@ const together = [
   },
   {
     title: 'Clear pricing',
-    desc: 'Managed Services is a monthly commitment of hours, with a scope agreed after your assessment. Because we use AI to work productively, we can offer you better value for the hours you choose. Book a free 30 minute conversation and we will quote what suits your organisation.',
+    desc: 'Managed Services starts from $1,000 plus GST a month for 10 hours, with a scope agreed after your assessment. Because we use AI to work productively, we can offer you better value for the hours you choose. Book a free 30 minute conversation and we will confirm the quote.',
   },
 ]
 
@@ -162,6 +162,12 @@ const serviceSchema = {
     url: 'https://www.collabedgesolutions.com.au',
   },
   areaServed: ['Wyndham', 'Melbourne', 'Geelong', 'Australia'],
+  offers: {
+    '@type': 'Offer',
+    price: '1000',
+    priceCurrency: 'AUD',
+    description: 'From $1,000 plus GST per month for 10 hours. Scope agreed after assessment.',
+  },
 }
 
 const faqSchema = {

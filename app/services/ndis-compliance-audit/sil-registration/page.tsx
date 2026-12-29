@@ -12,10 +12,10 @@ export const metadata: Metadata = {
   alternates: { canonical: '/services/ndis-compliance-audit/sil-registration' },
   title: 'SIL Registration Support | CollabEdge Solutions',
   description:
-    'NDIS SIL Registration support for Australian providers. $2,000 flat fee, senior-led, with a micro-provider concession available.',
+    'NDIS SIL Registration support for Australian providers. From $1,950 plus GST, senior-led, with a micro-provider concession available.',
   openGraph: {
     title: 'SIL Registration Support | CollabEdge Solutions',
-    description: 'Get SIL registered with senior-led support. $2,000.',
+    description: 'Get SIL registered with senior-led support. From $1,950 plus GST.',
     url: 'https://www.collabedgesolutions.com.au/services/ndis-compliance-audit/sil-registration',
     images: [{ url: '/opengraph-image', width: 1200, height: 630 }],
     type: 'website',
@@ -42,7 +42,7 @@ const serviceSchema = {
     'Supported Independent Living (SIL) registration support for NDIS providers, including documentation and audit readiness.',
   offers: {
     '@type': 'Offer',
-    price: '2000',
+    price: '1950',
     priceCurrency: 'AUD',
     availability: 'https://schema.org/InStock',
   },
@@ -55,7 +55,7 @@ const silFaqs: FAQ[] = [
   },
   {
     q: 'What if I am not eligible for the micro-provider concession?',
-    a: 'The standard $2,000 rate applies. We will confirm your eligibility honestly during the free consultation. There is no obligation either way.',
+    a: 'The standard rate from $1,950 plus GST applies. We will confirm your eligibility honestly during the free consultation. There is no obligation either way.',
   },
   {
     q: 'Do you guarantee registration approval?',
@@ -221,7 +221,7 @@ export default function SILRegistrationPage() {
           <FadeIn variant="fadeUp">
             <GoldRuleAnimated />
             <h2 className="text-[26px] font-bold text-text-dark tracking-tight mb-4 leading-snug">
-              What is included for $2,000?
+              What is included?
             </h2>
             <p className="text-[16px] text-slate leading-relaxed mb-10 max-w-[680px]">
               A complete, guided path to SIL registration readiness, not a template you fill in alone.
@@ -311,7 +311,7 @@ export default function SILRegistrationPage() {
         <div className="max-w-[600px] mx-auto">
           <FadeIn variant="fadeUp">
             <h2 className="text-[26px] font-bold text-white tracking-tight mb-4 leading-snug">
-              Senior-led. $2,000.
+              Senior-led. From $1,950 plus GST.
             </h2>
             <p className="text-[16px] text-[#D1D5DB] leading-relaxed mb-8">
               SIL registration done right, then ongoing compliance support to keep you audit ready all year.
