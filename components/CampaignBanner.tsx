@@ -28,9 +28,9 @@ const banners = [
   {
     id: 'registration-or-audit-2026',
     message:
-      'Is it time to get registered, or are you preparing for your next audit? See how I can help.',
+      'The NDIS landscape is changing. Is your house in order? See how I can help.',
     mobileMessage:
-      'Time to get registered, or preparing for your next audit? See how I can help.',
+      'NDIS landscape is changing. Is your house in order? See how I can help.',
     href: '/campaigns/get-your-house-in-order',
   },
 ]
