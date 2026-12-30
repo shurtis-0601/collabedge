@@ -112,6 +112,12 @@ const nextConfig = {
         destination: "/resources",
         permanent: true,
       },
+      // Campaign page permanent redirect
+      {
+        source: '/campaigns/sil-registration',
+        destination: '/campaigns/get-your-house-in-order',
+        permanent: true,
+      },
       // Temporary campaign short links, destinations may change
       {
         source: "/go/data",
