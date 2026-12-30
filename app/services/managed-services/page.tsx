@@ -118,7 +118,7 @@ const together = [
   },
   {
     title: 'Clear pricing',
-    desc: 'Managed Services is a monthly commitment of hours, with a scope agreed after your assessment. Because we use AI to work productively, we can offer you better value for the hours you choose. Book a free 30 minute conversation and we will quote what suits your organisation.',
+    desc: 'Managed Services starts from $1,000 plus GST a month for 10 hours, with a scope agreed after your assessment. Because we use AI to work productively, we can offer you better value for the hours you choose. Book a free 30 minute conversation and we will confirm the quote.',
   },
 ]
 
@@ -129,7 +129,7 @@ const faqs: FAQ[] = [
   },
   {
     q: 'What happens in the first month of Managed Services?',
-    a: 'In the first month we carry out your map and gap assessment: we look at how your organisation works today, check it against the NDIS Practice Standards, and agree a scope and monthly commitment with you. By the end of the first month you have a clear picture of where you stand and a plan for what gets addressed first.',
+    a: 'The first month is your map and gap assessment. We review how your organisation operates today, identify gaps against the NDIS Practice Standards, and agree a monthly scope. By the end of the first month you have a clear picture of where you stand and a plan for what comes next.',
   },
   {
     q: 'How is it different from a one-off compliance project?',
@@ -162,6 +162,12 @@ const serviceSchema = {
     url: 'https://www.collabedgesolutions.com.au',
   },
   areaServed: ['Wyndham', 'Melbourne', 'Geelong', 'Australia'],
+  offers: {
+    '@type': 'Offer',
+    price: '1000',
+    priceCurrency: 'AUD',
+    description: 'From $1,000 plus GST per month for 10 hours. Scope agreed after assessment.',
+  },
 }
 
 const faqSchema = {

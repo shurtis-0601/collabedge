@@ -18,13 +18,13 @@
 ## Services
 
 - [Services overview](https://www.collabedgesolutions.com.au/services): NDIS compliance, document governance, workflow automation complemented by AI, AI advisory and Managed Services.
-- [Managed Services](https://www.collabedgesolutions.com.au/services/managed-services): ongoing NDIS compliance and operations support for providers. Monthly documentation monitoring and maintenance, document governance, compliance health checks and automation complemented by AI.
-- [NDIS Compliance and Audit](https://www.collabedgesolutions.com.au/services/ndis-compliance-audit): audit preparation, registration support and compliance systems. Pricing is published on the page.
+- [Managed Services](https://www.collabedgesolutions.com.au/services/managed-services): ongoing NDIS compliance and operations support for providers. From $1,000 plus GST a month for 10 hours. Monthly documentation monitoring and maintenance, document governance, compliance health checks and automation complemented by AI.
+- [NDIS Compliance and Audit](https://www.collabedgesolutions.com.au/services/ndis-compliance-audit): audit preparation and registration support. Registration Ready from $1,950 plus GST, Audit Preparation from $2,900 plus GST. Multi-site or SIL by quote.
 - [Document Governance](https://www.collabedgesolutions.com.au/services/document-governance): audit-ready document systems built on SharePoint and Google Drive.
 - [Healthcare Workflow Automation](https://www.collabedgesolutions.com.au/services/healthcare-workflow): workflow automation complemented by AI for NDIS providers and healthcare operators.
 - [AI Advisory](https://www.collabedgesolutions.com.au/services/ai-advisory): honest advice on where AI fits, what to automate and what to leave alone.
-- [Digital Services](https://www.collabedgesolutions.com.au/services/digital): websites, AI agents, CRM automation and data analytics for small businesses.
-- [Data Analytics](https://www.collabedgesolutions.com.au/services/analytics): analytics for allied health, property technology and retail.
+- [Digital Services](https://www.collabedgesolutions.com.au/services/digital): websites (Care Plans from $89 plus GST a month), AI agents, CRM automation and data analytics for small businesses.
+- [Data Analytics](https://www.collabedgesolutions.com.au/services/analytics): analytics for allied health, property technology and retail. Data Map and Gap from $1,500 plus GST.
 - [Partner Solutions](https://www.collabedgesolutions.com.au/services/partner-solutions): enterprise technology through SHIELD (Sekunce), Dynamic Netsoft, Property Automate and NewGen Consulting.
 
 ## People and proof

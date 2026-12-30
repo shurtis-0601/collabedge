@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   title: 'NDIS Audit Preparation and Compliance | CollabEdge Solutions',
   alternates: { canonical: '/services/ndis-compliance-audit' },
   description:
-    'NDIS audit preparation, registration support and compliance management systems for providers in Wyndham, Melbourne and Geelong, with clear pricing from $2,500.',
+    'NDIS audit preparation and registration support for providers in Wyndham, Melbourne and Geelong. Registration Ready from $1,950 plus GST, Audit Preparation from $2,900 plus GST.',
   openGraph: {
     title: 'NDIS Audit Preparation and Compliance | CollabEdge Solutions',
     description:
@@ -43,9 +43,8 @@ const serviceSchema = {
   description:
     'NDIS compliance documentation, audit readiness, and governance frameworks for Australian NDIS providers.',
   offers: [
-    { '@type': 'Offer', name: 'Tier 1: Foundation', priceRange: '$2500-$4000', priceCurrency: 'AUD' },
-    { '@type': 'Offer', name: 'Tier 2: Comprehensive', priceRange: '$4500-$6500', priceCurrency: 'AUD' },
-    { '@type': 'Offer', name: 'Tier 3: Enterprise', priceRange: '$8000-$12000', priceCurrency: 'AUD' },
+    { '@type': 'Offer', name: 'NDIS Registration Ready', price: '1950', priceCurrency: 'AUD', description: 'From $1,950 plus GST. Auditor fee is separate.' },
+    { '@type': 'Offer', name: 'Audit Preparation', price: '2900', priceCurrency: 'AUD', description: 'Renewal, mid-term or certification. From $2,900 plus GST.' },
   ],
 }
 
@@ -56,7 +55,7 @@ const complianceFaqs: FAQ[] = [
   },
   {
     q: 'How long does an NDIS compliance engagement take?',
-    a: 'Tier 1 engagements typically take 3-4 weeks. Tier 2 engagements take 6-8 weeks. Tier 3 multi-site engagements are scoped individually based on complexity.',
+    a: 'Registration Ready engagements typically take 3-4 weeks. Audit Preparation engagements take 6-8 weeks. Multi-site and SIL engagements are scoped individually based on complexity.',
   },
   {
     q: 'Do I need to change software or platforms?',
@@ -68,7 +67,7 @@ const complianceFaqs: FAQ[] = [
   },
   {
     q: 'Is pricing negotiable for smaller providers?',
-    a: 'Tier 1 pricing already reflects a foundation-level scope for smaller and sole trader providers. Contact us to discuss your specific situation.',
+    a: 'Registration Ready pricing starts from $1,950 plus GST and already reflects a foundation scope for smaller and sole trader providers. Contact us to discuss your specific situation.',
   },
   {
     q: 'Do you work with providers outside Victoria?',
@@ -112,31 +111,23 @@ const features = [
   },
 ]
 
-const tier1Features = [
+const registrationReadyFeatures = [
   'Compliance gap assessment',
-  'Core policy and procedure set',
-  'Basic risk register',
+  'Core policy and procedure documentation',
+  'Risk management framework',
   'Email support during engagement',
 ]
 
-const tier2Features = [
-  'Everything in Tier 1',
-  'Full documentation rebuild',
+const auditPrepFeatures = [
+  'Compliance gap assessment',
+  'Full documentation review and rebuild',
   'Incident management framework',
   'Audit readiness preparation',
   'Direct phone and email support',
 ]
 
-const tier3Features = [
-  'Everything in Tier 2',
-  'Multi-site documentation',
-  'Custom governance framework',
-  'Ongoing advisory retainer option',
-  'Priority senior consultant access',
-]
-
 const processSteps = [
-  { step: '01', title: 'Free Consultation', desc: 'We discuss your current state and confirm the right tier.' },
+  { step: '01', title: 'Free Consultation', desc: 'We discuss your current state and confirm the right scope.' },
   { step: '02', title: 'Gap Assessment', desc: 'Existing documentation reviewed against NDIS Practice Standards.' },
   { step: '03', title: 'Rebuild', desc: 'Documentation and frameworks rebuilt to be clear and audit-ready.' },
   { step: '04', title: 'Handover', desc: 'Your team is trained on the new structure, ready for audit.' },
@@ -171,7 +162,7 @@ export default function NDISComplianceAuditPage() {
       <PageHero
         eyebrow="NDIS Compliance and Audit"
         h1="Compliance that holds up under review."
-        answerBlock="CollabEdge Solutions builds NDIS compliance documentation and audit readiness frameworks for Australian providers, structured, tested in live NDIS work, and built to withstand NDIS Commission scrutiny. Pricing starts from $2,500 with three transparent tiers based on scope."
+        answerBlock="CollabEdge Solutions builds NDIS compliance documentation and audit readiness frameworks for Australian providers, structured, tested in live NDIS work, and built to withstand NDIS Commission scrutiny. Registration Ready engagements start from $1,950 plus GST, and Audit Preparation (renewal, mid-term or certification) from $2,900 plus GST. Multi-site or SIL by quote. Every engagement starts with a free 30 minute conversation to confirm the scope."
       />
 
       {/* What does NDIS compliance support include? */}
@@ -251,27 +242,28 @@ export default function NDISComplianceAuditPage() {
               How much does NDIS compliance and audit support cost?
             </h2>
             <p className="text-[16px] text-[#D1D5DB] leading-relaxed mb-10 max-w-[680px]">
-              Pricing depends on the scope of your current documentation and the size of your organisation. Most providers fall into Tier 2. Every engagement begins with a free consultation to confirm the right scope before any commitment.
+              Pricing depends on the scope of your current documentation and what you are preparing for. Every engagement begins with a free 30 minute consultation to confirm the right scope before any commitment.
             </p>
           </FadeIn>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-[700px] mx-auto">
 
-            {/* Tier 1 */}
+            {/* Registration Ready */}
             <FadeIn variant="fadeUp" delay={0}>
               <div className="bg-white/[0.04] border border-white/10 rounded-xl p-7 h-full flex flex-col">
                 <span className="text-[13px] font-bold tracking-[.1em] uppercase text-[#9CA3AF] mb-2 block">
-                  Tier 1: Foundation
+                  NDIS Registration Ready
                 </span>
-                <div className="mb-5">
-                  <span className="text-[26px] font-bold text-white">$2,500</span>
-                  <span className="text-[14px] text-[#9CA3AF]"> – $4,000</span>
+                <div className="mb-1">
+                  <span className="text-[26px] font-bold text-white">From $1,950</span>
+                  <span className="text-[14px] text-[#9CA3AF]"> plus GST</span>
                 </div>
+                <p className="text-[13px] text-[#9CA3AF] mb-5">Auditor fee is separate and billed directly by your approved quality auditor.</p>
                 <p className="text-[16px] text-[#D1D5DB] leading-relaxed mb-6">
-                  For sole traders and small providers needing core compliance documentation in place.
+                  For providers registering for the first time or adding SIL to an existing registration.
                 </p>
                 <div className="flex flex-col gap-2.5 mb-8 flex-1">
-                  {tier1Features.map((item, i) => (
+                  {registrationReadyFeatures.map((item, i) => (
                     <div key={i} className="flex items-start gap-2">
                       <CheckCircle size={13} className="text-gold/60 flex-shrink-0 mt-0.5" />
                       <span className="text-[14px] text-[#D1D5DB]">{item}</span>
@@ -282,29 +274,27 @@ export default function NDISComplianceAuditPage() {
                   href="/appt"
                   className="block text-center bg-white/[0.08] text-white text-[14px] font-semibold rounded-lg py-3 hover:bg-white/[0.15] transition-colors"
                 >
-                  Discuss This Tier
+                  Book a Free Consultation
                 </a>
               </div>
             </FadeIn>
 
-            {/* Tier 2 — Most Popular */}
+            {/* Audit Preparation */}
             <FadeIn variant="fadeUp" delay={100}>
-              <div className="bg-gradient-to-b from-gold/15 to-gold/[0.05] border-2 border-gold rounded-xl p-7 h-full flex flex-col relative md:-translate-y-3 md:shadow-2xl">
-                <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-gold text-navy text-[13px] font-bold uppercase tracking-wide px-3 py-1 rounded-full">
-                  Most Popular
+              <div className="bg-gradient-to-b from-gold/15 to-gold/[0.05] border-2 border-gold rounded-xl p-7 h-full flex flex-col">
+                <span className="text-[13px] font-bold tracking-[.1em] uppercase text-brand-goldDark mb-2 block">
+                  Audit Preparation
                 </span>
-                <span className="text-[13px] font-bold tracking-[.1em] uppercase text-brand-goldDark mb-2 block mt-2">
-                  Tier 2: Comprehensive
-                </span>
-                <div className="mb-5">
-                  <span className="text-[26px] font-bold text-white">$4,500</span>
-                  <span className="text-[14px] text-[#D1D5DB]"> – $6,500</span>
+                <div className="mb-1">
+                  <span className="text-[26px] font-bold text-white">From $2,900</span>
+                  <span className="text-[14px] text-[#D1D5DB]"> plus GST</span>
                 </div>
+                <p className="text-[13px] text-[#9CA3AF] mb-5">Renewal, mid-term or certification audit. Auditor fee is separate.</p>
                 <p className="text-[16px] text-[#D1D5DB] leading-relaxed mb-6">
-                  For established providers preparing for certification or surveillance audit.
+                  For established providers preparing for a certification, surveillance or renewal audit.
                 </p>
                 <div className="flex flex-col gap-2.5 mb-8 flex-1">
-                  {tier2Features.map((item, i) => (
+                  {auditPrepFeatures.map((item, i) => (
                     <div key={i} className="flex items-start gap-2">
                       <CheckCircle size={13} className="text-gold flex-shrink-0 mt-0.5" />
                       <span className="text-[14px] text-[#F1F5F9]">{item}</span>
@@ -315,45 +305,23 @@ export default function NDISComplianceAuditPage() {
                   href="/appt"
                   className="block text-center bg-gold text-navy text-[14px] font-bold rounded-lg py-3 hover:bg-gold/90 transition-colors"
                 >
-                  Discuss This Tier
-                </a>
-              </div>
-            </FadeIn>
-
-            {/* Tier 3 */}
-            <FadeIn variant="fadeUp" delay={200}>
-              <div className="bg-white/[0.04] border border-white/10 rounded-xl p-7 h-full flex flex-col">
-                <span className="text-[13px] font-bold tracking-[.1em] uppercase text-[#9CA3AF] mb-2 block">
-                  Tier 3: Enterprise
-                </span>
-                <div className="mb-5">
-                  <span className="text-[26px] font-bold text-white">$8,000</span>
-                  <span className="text-[14px] text-[#9CA3AF]"> – $12,000</span>
-                </div>
-                <p className="text-[16px] text-[#D1D5DB] leading-relaxed mb-6">
-                  For larger providers or multi-site organisations with complex compliance needs.
-                </p>
-                <div className="flex flex-col gap-2.5 mb-8 flex-1">
-                  {tier3Features.map((item, i) => (
-                    <div key={i} className="flex items-start gap-2">
-                      <CheckCircle size={13} className="text-gold/60 flex-shrink-0 mt-0.5" />
-                      <span className="text-[14px] text-[#D1D5DB]">{item}</span>
-                    </div>
-                  ))}
-                </div>
-                <a
-                  href="/appt"
-                  className="block text-center bg-white/[0.08] text-white text-[14px] font-semibold rounded-lg py-3 hover:bg-white/[0.15] transition-colors"
-                >
-                  Discuss This Tier
+                  Book a Free Consultation
                 </a>
               </div>
             </FadeIn>
           </div>
 
+          <FadeIn variant="fadeUp" delay={200}>
+            <div className="mt-6 bg-white/[0.04] border border-white/10 rounded-xl p-5 text-center max-w-[700px] mx-auto">
+              <p className="text-[16px] text-[#D1D5DB]">
+                Multi-site or SIL engagements are scoped individually. Book a free 30 minute conversation and we will confirm the quote.
+              </p>
+            </div>
+          </FadeIn>
+
           <FadeIn variant="fadeUp" delay={300}>
-            <p className="text-[16px] text-[#9CA3AF] text-center mt-8">
-              Not sure which tier fits? Every engagement starts with a free 30-minute consultation to confirm scope.
+            <p className="text-[16px] text-[#9CA3AF] text-center mt-6">
+              Not sure which scope fits? Every engagement starts with a free 30 minute conversation to confirm it.
             </p>
           </FadeIn>
         </div>
@@ -429,7 +397,7 @@ export default function NDISComplianceAuditPage() {
       {/* CTA */}
       <CTASection
         heading="Ready to get audit-ready?"
-        sub="Free 30-minute consultation. We will confirm the right tier together."
+        sub="Free 30 minute consultation. We will confirm the right scope together."
         ctaLabel="Book a Free Consultation"
         ctaHref="/appt"
       />
