@@ -4,6 +4,7 @@ import { Analytics } from "@vercel/analytics/react";
 import SiteHeader from "@/components/layout/SiteHeader";
 import SiteFooter from "@/components/layout/SiteFooter";
 import CampaignBanner from "@/components/CampaignBanner";
+import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import "./globals.css";
 
 const inter = Inter({
@@ -16,18 +17,51 @@ const orgSchema = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   name: "CollabEdge Solutions",
+  alternateName: ["Hurtis CollabEdge Solutions"],
+  identifier: {
+    "@type": "PropertyValue",
+    propertyID: "ABN",
+    value: "38 557 169 242",
+  },
   url: "https://www.collabedgesolutions.com.au",
   logo: "https://www.collabedgesolutions.com.au/images/logo.png",
   description:
-    "NDIS compliance, workflow automation, and enterprise technology consulting. Melbourne, Australia.",
+    "NDIS audit preparation, compliance, AI and workflow automation, data security and Managed Services for providers in Wyndham, Melbourne and Geelong.",
+  email: "info@collabedgesolutions.com.au",
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Melbourne",
+    addressLocality: "Wyndham",
     addressRegion: "VIC",
     addressCountry: "AU",
   },
-  telephone: "0426464442",
-  areaServed: "AU",
+  telephone: "+61426464442",
+  areaServed: [
+    { "@type": "AdministrativeArea", name: "Wyndham, Victoria" },
+    { "@type": "City", name: "Melbourne" },
+    { "@type": "City", name: "Geelong" },
+    { "@type": "City", name: "Geelong West" },
+    { "@type": "City", name: "Point Cook" },
+    { "@type": "City", name: "Truganina" },
+    { "@type": "City", name: "Wyndham Vale" },
+    { "@type": "City", name: "Hoppers Crossing" },
+    { "@type": "Country", name: "Australia" },
+    { "@type": "Place", name: "Asia Pacific" },
+  ],
+  sameAs: ["https://www.linkedin.com/company/collabedge-solutions/"],
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "CollabEdge Solutions services",
+    itemListElement: [
+      "NDIS Compliance and Audit",
+      "Document Governance",
+      "Healthcare Workflow Automation",
+      "AI Advisory",
+      "Managed Services",
+    ].map((name) => ({
+      "@type": "Offer",
+      itemOffered: { "@type": "Service", name },
+    })),
+  },
   founder: {
     "@type": "Person",
     name: "Sinclair Hurtis",
@@ -64,6 +98,7 @@ export default function RootLayout({
       <body className="bg-navy text-white min-h-screen flex flex-col">
         <SiteHeader />
         <CampaignBanner />
+        <BreadcrumbJsonLd />
         <main className="flex-1">{children}</main>
         <SiteFooter />
         <Analytics />

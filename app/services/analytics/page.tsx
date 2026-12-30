@@ -5,6 +5,7 @@ import CTASection from '@/components/ui/CTASection'
 import FAQAccordion, { FAQ } from '@/components/sections/FAQAccordion'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/services/analytics' },
   title: 'Data Analytics for SMEs | CollabEdge Solutions',
   description:
     'CollabEdge builds the reporting layer from data your business already has. Practical analytics for health providers, property businesses and retailers.',
@@ -68,7 +69,7 @@ const analyticsFaqs: FAQ[] = [
   },
   {
     q: 'What does this actually cost?',
-    a: 'It depends on scope, which is why we define it upfront rather than pricing blind. You will see the investment and the reporting outcome side by side before deciding anything.',
+    a: 'In your free 30 minute conversation we review what data you already have and where the biggest opportunities are. Data Map and Gap engagements start from $1,500 plus GST, with the final scope confirmed before any commitment.',
   },
   {
     q: 'Do you build a one off report or an ongoing dashboard?',
@@ -142,7 +143,7 @@ export default function AnalyticsHubPage() {
               Three Industries. One Approach.
             </h2>
             <p className="text-[16px] text-slate leading-relaxed mb-10 max-w-[640px]">
-              We have built specific, practitioner-tested use cases for three industries. Select your sector to see the problems we solve and the reporting structures we build.
+              We have built specific use cases, tested in practice, for three industries. Select your sector to see the problems we solve and the reporting structures we build.
             </p>
           </FadeIn>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
@@ -155,7 +156,7 @@ export default function AnalyticsHubPage() {
                   <h3 className="text-[18px] font-bold text-text-dark mb-3 group-hover:text-brand-goldLight transition-colors">
                     {industry.label}
                   </h3>
-                  <p className="text-[15px] text-slate leading-relaxed mb-4">{industry.description}</p>
+                  <p className="text-[16px] text-slate leading-relaxed mb-4">{industry.description}</p>
                   <span className="text-[14px] font-semibold text-brand-goldLight group-hover:underline underline-offset-2">
                     See use cases &rarr;
                   </span>

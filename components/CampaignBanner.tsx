@@ -4,15 +4,17 @@ import { useState, useEffect } from 'react'
 import { usePathname } from 'next/navigation'
 import { X } from 'lucide-react'
 
-const DISMISS_KEY = 'ce_sil_banner_dismissed'
+const DISMISS_KEY = 'ce_registration_banner_dismissed'
 
 const EXCLUDED_PATHS = [
+  '/services/ndis-compliance-audit',
   '/services/partner-solutions',
   '/services/partner-solutions/shield',
   '/services/partner-solutions/dynamic-netsoft',
   '/services/partner-solutions/property-automate',
   '/services/partner-solutions/newgen-consulting',
   '/campaigns/sil-registration',
+  '/campaigns/get-your-house-in-order',
   '/campaigns/proptech-data-analytics',
   '/campaigns/allied-health-data-analytics',
   '/campaigns/retail-data-analytics',
@@ -24,12 +26,12 @@ const EXCLUDED_PATHS = [
 
 const banners = [
   {
-    id: 'sil-registration-2026',
+    id: 'registration-or-audit-2026',
     message:
-      'NDIS SIL providers: registration is now mandatory. Find out what the 1 October 2026 deadline means for you.',
+      'Is it time to get registered, or are you preparing for your next audit? See how I can help.',
     mobileMessage:
-      'NDIS SIL providers: registration is now mandatory. Learn what it means for you.',
-    href: '/campaigns/sil-registration',
+      'Time to get registered, or preparing for your next audit? See how I can help.',
+    href: '/campaigns/get-your-house-in-order',
   },
 ]
 
@@ -69,12 +71,12 @@ export default function CampaignBanner() {
         opacity: state === 'dismissing' ? 0 : 1,
         transition: 'opacity 0.2s',
       }}
-      className="sticky top-[72px] lg:top-[96px] z-40 w-full bg-[#030F23] border-y border-[#E6B85C]/40"
+      className="lg:sticky lg:top-[96px] z-40 w-full bg-[#030F23] border-y border-[#E6B85C]/40"
     >
       <div className="max-w-[1000px] mx-auto flex items-center justify-between gap-4 px-5 sm:px-10 py-2.5">
         <a
           href={banner.href}
-          className="text-[13px] sm:text-[14px] font-medium text-[#E6B85C] hover:text-white transition-colors leading-snug flex-1 text-center sm:text-left"
+          className="text-[14px] font-medium text-[#E6B85C] hover:text-white transition-colors leading-snug flex-1 text-center sm:text-left"
         >
           <span className="sm:hidden">{banner.mobileMessage}</span>
           <span className="hidden sm:inline">{banner.message}</span>

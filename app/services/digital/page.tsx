@@ -8,6 +8,7 @@ import GoldRuleAnimated from '@/components/ui/GoldRuleAnimated'
 import FAQAccordion, { FAQ } from '@/components/sections/FAQAccordion'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/services/digital' },
   title: 'Digital Services for Small Business | CollabEdge Solutions',
   description:
     'Websites, AI agents, CRM automation, and data analytics for NDIS providers and small businesses. Senior-led, practical, and cost-conscious.',
@@ -39,6 +40,13 @@ const serviceSchema = {
   areaServed: 'AU',
   description:
     'Websites, AI agents and chatbots, CRM and email automation, digital presence, and data analytics for NDIS providers and Australian small businesses.',
+  offers: {
+    '@type': 'Offer',
+    name: 'Website Care Plan',
+    price: '89',
+    priceCurrency: 'AUD',
+    description: 'From $89 plus GST per month. Ongoing website management, search optimisation and content updates.',
+  },
 }
 
 const digitalFaqs: FAQ[] = [
@@ -49,6 +57,10 @@ const digitalFaqs: FAQ[] = [
   {
     q: 'What does an AI chatbot cost for a small business?',
     a: 'It depends on scope, which is exactly why we define it in the roadmap stage before any build. You will see the investment and the expected time savings side by side before deciding.',
+  },
+  {
+    q: 'What do Website Care Plans cost?',
+    a: 'Website Care Plans start from $89 plus GST a month. They cover ongoing management, search optimisation and content updates. Book a free 30 minute conversation and we will confirm the right plan for your site.',
   },
   {
     q: 'Do you only work with NDIS providers?',
@@ -182,7 +194,7 @@ export default function DigitalServicesPage() {
                     <service.icon size={18} className="text-gold" />
                   </div>
                   <h3 className="text-[18px] font-bold text-text-dark mb-3">{service.title}</h3>
-                  <p className="text-[14px] text-slate leading-relaxed">{service.body}</p>
+                  <p className="text-[16px] text-slate leading-relaxed">{service.body}</p>
                 </div>
               </FadeIn>
             ))}
@@ -249,7 +261,7 @@ export default function DigitalServicesPage() {
                     {item.step}
                   </span>
                   <h3 className="text-[18px] font-bold text-white mb-2">{item.title}</h3>
-                  <p className="text-[14px] text-[#D1D5DB] leading-relaxed">{item.body}</p>
+                  <p className="text-[16px] text-[#D1D5DB] leading-relaxed">{item.body}</p>
                 </div>
               </FadeIn>
             ))}
@@ -271,7 +283,7 @@ export default function DigitalServicesPage() {
               <div className="bg-white rounded-xl p-7 border border-border h-full">
                 <h3 className="text-[18px] font-bold text-text-dark mb-3">Websites</h3>
                 <p className="text-[16px] text-slate leading-relaxed">
-                  Website builds are packaged with defined inclusions, so you know exactly what is covered before we start. Inclusions are confirmed in your roadmap, sized to your situation.
+                  Website builds are packaged with defined inclusions, so you know exactly what is covered before we start. Website Care Plans start from $89 plus GST a month and cover ongoing management, search optimisation and updates. Inclusions are confirmed in your roadmap, sized to your situation.
                 </p>
               </div>
             </FadeIn>

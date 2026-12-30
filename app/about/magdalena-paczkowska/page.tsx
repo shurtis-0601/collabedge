@@ -9,6 +9,7 @@ import FadeIn from '@/components/FadeIn'
 import GoldRuleAnimated from '@/components/ui/GoldRuleAnimated'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/about/magdalena-paczkowska' },
   title: 'Magdalena Paczkowska, NDIS Practitioner | CollabEdge Solutions',
   description:
     'Magdalena Paczkowska, Senior Support Coordinator and Early Intervention Key Worker, brings 25+ years across early childhood and special education.',
@@ -164,7 +165,7 @@ export default function MagdalenaPaczkowskaPage() {
               <h1 className="text-[34px] md:text-[40px] font-bold text-white tracking-tight leading-[1.1] mb-5">
                 Magdalena Paczkowska
               </h1>
-              <p className="text-[15px] text-[#D1D5DB] leading-relaxed mb-5 border-l-2 border-gold pl-5">
+              <p className="text-[16px] text-[#D1D5DB] leading-relaxed mb-5 border-l-2 border-gold pl-5">
                 Magdalena has always been passionate about supporting and empowering people.
                 With qualifications and experience across early childhood, special education,
                 social work and physiotherapy, she brings over 25 years of relevant industry
@@ -215,7 +216,7 @@ export default function MagdalenaPaczkowskaPage() {
                     <card.icon size={18} className="text-gold" />
                   </div>
                   <h3 className="text-[18px] font-bold text-text-dark mb-2">{card.title}</h3>
-                  <p className="text-[14px] text-slate leading-relaxed">{card.body}</p>
+                  <p className="text-[16px] text-slate leading-relaxed">{card.body}</p>
                 </div>
               </FadeIn>
             ))}
@@ -248,7 +249,7 @@ export default function MagdalenaPaczkowskaPage() {
                     <h3 className="text-[18px] font-bold text-text-dark mb-1">
                       {item.discipline}
                     </h3>
-                    <p className="text-[14px] text-slate leading-relaxed">{item.detail}</p>
+                    <p className="text-[16px] text-slate leading-relaxed">{item.detail}</p>
                   </div>
                 </div>
               </FadeIn>
@@ -285,7 +286,7 @@ export default function MagdalenaPaczkowskaPage() {
                   <FadeIn key={i} variant="fadeUp" delay={i * 60}>
                     <div className="flex items-start gap-3 bg-white/[0.04] border border-white/[0.08] rounded-lg p-4">
                       <CheckCircle size={14} className="text-gold flex-shrink-0 mt-0.5" />
-                      <span className="text-[14px] text-[#D1D5DB] leading-relaxed">{item}</span>
+                      <span className="text-[16px] text-[#D1D5DB] leading-relaxed">{item}</span>
                     </div>
                   </FadeIn>
                 ))}
@@ -297,7 +298,7 @@ export default function MagdalenaPaczkowskaPage() {
 
       {/* CTA */}
       <CTASection
-        heading="Work with a practitioner-led team."
+        heading="Work with a team that is active in NDIS."
         sub="Every CollabEdge NDIS engagement is informed by active frontline practice."
         ctaLabel="Book a Free Consultation"
         ctaHref="/appt"
