@@ -11,7 +11,9 @@ export default function SiteFooter() {
             <p className="text-[14px] text-[#D1D5DB] leading-relaxed">
               ABN 38 557 169 242
               <br />
-              Melbourne, Victoria
+              <Link href="/ndis-compliance-wyndham" className="hover:text-brand-goldDark transition-colors">
+                Based in Wyndham, Victoria
+              </Link>
               <br />
               <a
                 href="mailto:info@collabedgesolutions.com.au"

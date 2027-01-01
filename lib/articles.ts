@@ -20,6 +20,11 @@ export type Article = {
   redirectFrom: string
   thumbnail: ArticleImage
   blocks: Block[]
+  // Question and answer pairs for FAQPage JSON-LD. Only set when the
+  // frontmatter has faq: true, taken from the section that starts with
+  // the h2 "Frequently asked questions" (### question, then answer
+  // paragraphs), so the schema always matches the visible text.
+  faqs?: { q: string; a: string }[]
 }
 
 // Dimensions of the processed images in public/images/blog (max width 1200px)
@@ -250,6 +255,32 @@ function parseBody(body: string, manifest: ManifestEntry[]): Block[] {
   return blocks
 }
 
+// Plain text for schema: drop [label](href) link syntax and **bold** markers
+function toPlainText(text: string): string {
+  return text.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1')
+}
+
+function extractFaqs(blocks: Block[]): { q: string; a: string }[] {
+  const start = blocks.findIndex(
+    (b) => b.type === 'h2' && /^frequently asked questions/i.test(b.text)
+  )
+  if (start < 0) return []
+  const faqs: { q: string; a: string }[] = []
+  for (let i = start + 1; i < blocks.length; i++) {
+    const b = blocks[i]
+    if (b.type === 'h2') break
+    if (b.type === 'h3') {
+      faqs.push({ q: toPlainText(b.text), a: '' })
+      continue
+    }
+    if (b.type === 'p' && faqs.length > 0) {
+      const last = faqs[faqs.length - 1]
+      last.a = last.a ? `${last.a} ${toPlainText(b.text)}` : toPlainText(b.text)
+    }
+  }
+  return faqs.filter((f) => f.a.length > 0)
+}
+
 function parseArticle(filename: string): Article | null {
   const raw = fs
     .readFileSync(path.join(ARTICLES_DIR, filename), 'utf-8')
@@ -300,6 +331,7 @@ function parseArticle(filename: string): Article | null {
     redirectFrom: meta.redirect_from,
     thumbnail: toImage(thumbEntry!),
     blocks,
+    faqs: meta.faq === 'true' ? extractFaqs(blocks) : undefined,
   }
 }
 
