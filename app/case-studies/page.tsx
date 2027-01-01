@@ -204,6 +204,9 @@ export default function CaseStudiesPage() {
               <p className="text-[16px] text-[#D1D5DB] leading-relaxed mb-8">
                 Katelyn came to CollabEdge as a new NDIS provider navigating a complex onboarding process. We worked together on compliance documentation, service agreements, and building an audit-ready operational foundation.
               </p>
+              <p className="text-[16px] text-[#D1D5DB] leading-relaxed mb-8 -mt-4">
+                The pack built in Western Australian laws and legislation, alongside the national NDIS Practice Standards.
+              </p>
 
               {/* Quote block */}
               <div className="bg-white/[0.04] border-l-2 border-gold pl-6 py-5 pr-5 rounded-r-lg">

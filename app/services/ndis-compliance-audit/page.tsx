@@ -8,12 +8,16 @@ import CTASection from '@/components/ui/CTASection'
 import FadeIn from '@/components/FadeIn'
 import GoldRuleAnimated from '@/components/ui/GoldRuleAnimated'
 import FAQAccordion, { type FAQ } from '@/components/sections/FAQAccordion'
+import {
+  faqEngagementLength, faqWhichAudit, faqWhichRegistrations, faqExtraServices,
+  faqMicroProviders, faqGuarantee, faqOutsideVictoria, faqNotIncluded, faqPageSchema,
+} from '@/lib/ndis-faqs'
 
 export const metadata: Metadata = {
   title: 'NDIS Audit Preparation and Compliance | CollabEdge Solutions',
   alternates: { canonical: '/services/ndis-compliance-audit' },
   description:
-    'NDIS audit preparation and registration support for providers in Wyndham, Melbourne and Geelong. Registration Ready from $1,950 plus GST, Audit Preparation from $2,900 plus GST.',
+    'NDIS audit preparation and registration support for providers in Wyndham, Melbourne and Geelong. Registration Ready from $1,950 plus GST (verification) or $3,650 plus GST (certification), Audit Preparation from $2,900 plus GST.',
   openGraph: {
     title: 'NDIS Audit Preparation and Compliance | CollabEdge Solutions',
     description:
@@ -43,7 +47,8 @@ const serviceSchema = {
   description:
     'NDIS compliance documentation, audit readiness, and governance frameworks for Australian NDIS providers.',
   offers: [
-    { '@type': 'Offer', name: 'NDIS Registration Ready', price: '1950', priceCurrency: 'AUD', description: 'From $1,950 plus GST. Auditor fee is separate.' },
+    { '@type': 'Offer', name: 'NDIS Registration Ready (verification)', price: '1950', priceCurrency: 'AUD', description: 'From $1,950 plus GST. Auditor fee is separate.' },
+    { '@type': 'Offer', name: 'NDIS Registration Ready (certification)', price: '3650', priceCurrency: 'AUD', description: 'From $3,650 plus GST. Auditor fee is separate.' },
     { '@type': 'Offer', name: 'Audit Preparation', price: '2900', priceCurrency: 'AUD', description: 'Renewal, mid-term or certification. From $2,900 plus GST.' },
   ],
 }
@@ -53,10 +58,14 @@ const complianceFaqs: FAQ[] = [
     q: 'What is an NDIS compliance management system?',
     a: 'It is the set of documented policies, procedures, records and regular checks that shows your organisation meets the NDIS Practice Standards, and keeps showing it as you grow. We build it on the Microsoft 365 or Google Workspace tools you already own, so your team can find evidence quickly, keep it current and be ready when an auditor asks.',
   },
-  {
-    q: 'How long does an NDIS compliance engagement take?',
-    a: 'Registration Ready engagements typically take 3-4 weeks. Audit Preparation engagements take 6-8 weeks. Multi-site and SIL engagements are scoped individually based on complexity.',
-  },
+  faqEngagementLength,
+  faqWhichAudit,
+  faqWhichRegistrations,
+  faqExtraServices,
+  faqMicroProviders,
+  faqGuarantee,
+  faqOutsideVictoria,
+  faqNotIncluded,
   {
     q: 'Do I need to change software or platforms?',
     a: 'No. CollabEdge Solutions builds compliance frameworks using the Microsoft 365 or Google Workspace environment you already have. We do not require new platform purchases.',
@@ -65,28 +74,9 @@ const complianceFaqs: FAQ[] = [
     q: 'What happens if I am audited during the engagement?',
     a: 'We prioritise the highest-risk documentation first specifically to reduce this risk, and can accelerate timelines if an audit date is already confirmed.',
   },
-  {
-    q: 'Is pricing negotiable for smaller providers?',
-    a: 'Registration Ready pricing starts from $1,950 plus GST and already reflects a foundation scope for smaller and sole trader providers. Contact us to discuss your specific situation.',
-  },
-  {
-    q: 'Do you work with providers outside Victoria?',
-    a: 'Yes. CollabEdge Solutions works with NDIS providers across Australia, with most engagements delivered remotely.',
-  },
 ]
 
-const faqSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: complianceFaqs.map((faq) => ({
-    '@type': 'Question',
-    name: faq.q,
-    acceptedAnswer: {
-      '@type': 'Answer',
-      text: faq.a,
-    },
-  })),
-}
+const faqSchema = faqPageSchema(complianceFaqs)
 
 const features = [
   {
@@ -162,7 +152,7 @@ export default function NDISComplianceAuditPage() {
       <PageHero
         eyebrow="NDIS Compliance and Audit"
         h1="Compliance that holds up under review."
-        answerBlock="CollabEdge Solutions builds NDIS compliance documentation and audit readiness frameworks for Australian providers, structured, tested in live NDIS work, and built to withstand NDIS Commission scrutiny. Registration Ready engagements start from $1,950 plus GST, and Audit Preparation (renewal, mid-term or certification) from $2,900 plus GST. Multi-site or SIL by quote. Every engagement starts with a free 30 minute conversation to confirm the scope."
+        answerBlock="CollabEdge Solutions builds NDIS compliance documentation and audit readiness frameworks for Australian providers, structured, tested in live NDIS work, and built to withstand NDIS Commission scrutiny. Registration Ready engagements start from $1,950 plus GST for verification and $3,650 plus GST for certification, and Audit Preparation (renewal, mid-term or certification) from $2,900 plus GST. Multi-site or SIL by quote. Every engagement starts with a free 30 minute conversation to confirm the scope."
       />
 
       {/* What does NDIS compliance support include? */}
@@ -256,7 +246,11 @@ export default function NDISComplianceAuditPage() {
                 </span>
                 <div className="mb-1">
                   <span className="text-[26px] font-bold text-white">From $1,950</span>
-                  <span className="text-[14px] text-[#9CA3AF]"> plus GST</span>
+                  <span className="text-[14px] text-[#9CA3AF]"> plus GST, verification</span>
+                </div>
+                <div className="mb-1">
+                  <span className="text-[26px] font-bold text-white">From $3,650</span>
+                  <span className="text-[14px] text-[#9CA3AF]"> plus GST, certification</span>
                 </div>
                 <p className="text-[13px] text-[#9CA3AF] mb-5">Auditor fee is separate and billed directly by your approved quality auditor.</p>
                 <p className="text-[16px] text-[#D1D5DB] leading-relaxed mb-6">

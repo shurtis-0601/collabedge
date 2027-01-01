@@ -7,6 +7,9 @@ import CTASection from '@/components/ui/CTASection'
 import FadeIn from '@/components/FadeIn'
 import GoldRuleAnimated from '@/components/ui/GoldRuleAnimated'
 import FAQAccordion, { type FAQ } from '@/components/sections/FAQAccordion'
+import {
+  faqSilLength, faqWhichAudit, faqExtraServices, faqGuarantee, faqNotIncluded, faqPageSchema,
+} from '@/lib/ndis-faqs'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/services/ndis-compliance-audit/sil-registration' },
@@ -49,29 +52,18 @@ const serviceSchema = {
 }
 
 const silFaqs: FAQ[] = [
-  {
-    q: 'How long does SIL registration take once documentation is ready?',
-    a: 'Once your documentation is complete, submission timelines depend on the NDIS Commission, typically several weeks. CollabEdge Solutions focuses on getting your documentation right so the submission itself goes smoothly.',
-  },
+  faqSilLength,
+  faqWhichAudit,
+  faqExtraServices,
   {
     q: 'What if I am not eligible for the micro-provider concession?',
     a: 'The standard rate from $1,950 plus GST applies. We will confirm your eligibility honestly during the free consultation. There is no obligation either way.',
   },
-  {
-    q: 'Do you guarantee registration approval?',
-    a: 'No registration support provider can guarantee Commission approval, as that decision sits with the NDIS Commission. CollabEdge Solutions ensures your documentation meets the required standard before submission.',
-  },
+  faqGuarantee,
+  faqNotIncluded,
 ]
 
-const faqSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: silFaqs.map((faq) => ({
-    '@type': 'Question',
-    name: faq.q,
-    acceptedAnswer: { '@type': 'Answer', text: faq.a },
-  })),
-}
+const faqSchema = faqPageSchema(silFaqs)
 
 const rightFit = [
   'You are registering for SIL for the first time',
