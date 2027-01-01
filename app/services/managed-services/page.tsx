@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import {
   ClipboardCheck, FolderOpen, Brain, Workflow, FileText, Users,
-  AlertCircle, BarChart3, Globe, ShieldCheck, ArrowRight,
+  AlertCircle, BarChart3, Globe, ShieldCheck, ArrowRight, Scale,
 } from 'lucide-react'
 import PageHero from '@/components/corporate/PageHero'
 import CTASection from '@/components/ui/CTASection'
@@ -55,8 +55,8 @@ const modules = [
   },
   {
     icon: FileText,
-    title: 'Case notes automation',
-    desc: 'Depending on your assessment, we can build case notes automation on the Microsoft or Google tools you already have, which can reduce your reliance on third party vendors. The decision is always yours.',
+    title: 'Case notes and incident reports',
+    desc: 'We draft case notes and incident reports with safety and confidentiality at the heart. Our MedPrivacy de-identification removes identifying details before information goes into an AI tool, and a person reviews every draft. Depending on your assessment, we can build this on the Microsoft or Google tools you already have.',
   },
   {
     icon: Users,
@@ -70,8 +70,13 @@ const modules = [
   },
   {
     icon: ClipboardCheck,
-    title: 'Support with department documents',
-    desc: 'Administrative support to prepare documents for the NDIS, such as a Request for Review of a Decision, a review of assessments or tribunal preparation. This is administrative support, not legal advice.',
+    title: 'RORD preparation',
+    desc: 'We prepare Request for Review of a Decision (RORD) documents for internal reviews, including reviews under the new way of planning, where the focus is whether the Support Needs Assessment was the right basis for the budget and whether the budget method was applied correctly.',
+  },
+  {
+    icon: Scale,
+    title: 'Administrative Review Tribunal preparation',
+    desc: 'Evidence and report preparation for matters at the Administrative Review Tribunal. This is administrative support, not legal advice or representation.',
   },
   {
     icon: BarChart3,
@@ -140,6 +145,10 @@ const faqs: FAQ[] = [
     a: 'No. Your certification or verification audit is carried out by an approved quality auditor. We prepare you for it, and our regular compliance health checks help you stay ready between audits.',
   },
   {
+    q: 'Can you help with NDIS reviews and tribunal matters?',
+    a: 'Yes, as an add on. We prepare Request for Review of a Decision (RORD) documents for internal reviews, including reviews under the new way of planning that look at the Support Needs Assessment and the budget method. For Administrative Review Tribunal matters we prepare evidence and reports. This is administrative support, not legal advice or representation.',
+  },
+  {
     q: 'Do I need to change my software?',
     a: 'No. We start with the Microsoft 365 or Google Workspace tools you already have. After your assessment we may suggest consolidating tools, always with data privacy in mind, and the decision is yours.',
   },
@@ -155,7 +164,7 @@ const serviceSchema = {
   name: 'Managed Services: ongoing NDIS compliance support',
   serviceType: 'Ongoing NDIS compliance and operations support',
   description:
-    'Monthly monitoring and maintenance of NDIS provider documentation, document governance, compliance health checks and workflow automation complemented by AI.',
+    'Monthly monitoring and maintenance of NDIS provider documentation, document governance, compliance health checks and workflow automation complemented by AI. Optional add ons include case notes and incident report drafting with MedPrivacy de-identification, RORD preparation for internal reviews, and evidence and report preparation for Administrative Review Tribunal matters.',
   provider: {
     '@type': 'Organization',
     name: 'CollabEdge Solutions',
