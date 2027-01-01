@@ -56,7 +56,12 @@ const modules = [
   {
     icon: FileText,
     title: 'Case notes and incident reports',
-    desc: 'We draft case notes and incident reports with safety and confidentiality at the heart. Our MedPrivacy de-identification removes identifying details before information goes into an AI tool, and a person reviews every draft. Depending on your assessment, we can build this on the Microsoft or Google tools you already have.',
+    desc: 'We draft case notes and incident reports with safety and confidentiality at the heart. Our MedPrivacy de-identification removes identifying details before information goes into an AI tool, and a person reviews every draft.',
+  },
+  {
+    icon: Workflow,
+    title: 'Case notes automation',
+    desc: 'Available as part of your engagement or as a project on its own, and part of the NDIS CRM we are building. Our Microsoft 365 version uses Power Automate with AI through an API to draft case notes in a consistent way, and is already in use with an NDIS provider. A Google Workspace version is in development.',
   },
   {
     icon: Users,
