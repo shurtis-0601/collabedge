@@ -31,7 +31,7 @@ const houseInOrder = [
 const faqs: FAQ[] = [
   {
     q: 'What does it cost to get started?',
-    a: 'Registration and documentation support starts from $1,950 plus GST for a registration engagement, with the exact scope confirmed once we understand your situation. Ongoing support through Managed Services starts from $1,000 plus GST a month for 10 hours. If you have a written quote from an Australian consultant for the same scope and have been quoted more, bring it to us and we will aim to beat it.',
+    a: 'Registration and documentation support starts from $1,950 plus GST for a verification registration and from $3,650 plus GST for a certification registration, with the exact scope confirmed once we understand your situation. Ongoing support through Managed Services starts from $1,000 plus GST a month for 10 hours. If you have a written quote from an Australian consultant for the same scope and have been quoted more, bring it to us and we will aim to beat it.',
   },
   {
     q: 'Why should I get other quotes first?',
@@ -58,7 +58,7 @@ const faqs: FAQ[] = [
 export const metadata: Metadata = {
   title: 'Get Your NDIS House in Order | CollabEdge Solutions',
   description:
-    'Registration, audit readiness, streamlined processes and AI used with care for NDIS providers in Australia. From $1,950 plus GST for registration support. Get other quotes first.',
+    'Registration, audit readiness, streamlined processes and AI used with care for NDIS providers in Australia. From $1,950 plus GST for verification registration support and $3,650 plus GST for certification. Get other quotes first.',
 }
 
 export default function GetYourHouseInOrderPage() {
@@ -83,7 +83,7 @@ export default function GetYourHouseInOrderPage() {
             <div className="mt-8 inline-flex flex-col border border-[#E6B85C]/50 rounded-lg px-6 py-5 bg-[#E6B85C]/[0.06]">
               <span className="text-[38px] font-extrabold text-[#E6B85C] leading-none tracking-tight">From $1,950</span>
               <span className="text-[16px] text-[#D1D5DB] mt-2 max-w-[360px] leading-relaxed">
-                Registration support and documentation. Plus GST. Exact scope confirmed after we understand your situation.
+                Verification registration support and documentation. Certification from $3,650. Plus GST. Exact scope confirmed after we understand your situation.
               </span>
             </div>
           </FadeIn>

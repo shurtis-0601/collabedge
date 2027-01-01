@@ -2,7 +2,24 @@
 import { useId, useState } from 'react'
 import { ChevronDown } from 'lucide-react'
 
-export type FAQ = { q: string; a: string }
+// link: optional text inside the answer to render as a link. The answer
+// text itself never changes, so FAQPage schema built from `a` still
+// matches what visitors see. Line breaks in `a` render as paragraphs.
+export type FAQ = { q: string; a: string; link?: { text: string; href: string } }
+
+function AnswerLine({ line, link }: { line: string; link?: FAQ['link'] }) {
+  if (!link || !line.includes(link.text)) return <>{line}</>
+  const [before, ...rest] = line.split(link.text)
+  return (
+    <>
+      {before}
+      <a href={link.href} className="font-semibold text-brand-goldLight underline underline-offset-2 hover:no-underline">
+        {link.text}
+      </a>
+      {rest.join(link.text)}
+    </>
+  )
+}
 
 const defaultFaqs: FAQ[] = [
   {
@@ -56,7 +73,13 @@ export default function FAQAccordion({ faqs = defaultFaqs }: { faqs?: FAQ[] }) {
             hidden={openIndex !== i}
             className="px-5 pb-5"
           >
-            <p className="text-[16px] text-slate leading-relaxed">{faq.a}</p>
+            <div className="flex flex-col gap-3">
+              {faq.a.split('\n').map((line, j) => (
+                <p key={j} className="text-[16px] text-slate leading-relaxed">
+                  <AnswerLine line={line} link={faq.link} />
+                </p>
+              ))}
+            </div>
           </div>
         </div>
       ))}

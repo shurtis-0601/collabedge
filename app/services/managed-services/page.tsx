@@ -8,6 +8,7 @@ import CTASection from '@/components/ui/CTASection'
 import FadeIn from '@/components/FadeIn'
 import GoldRuleAnimated from '@/components/ui/GoldRuleAnimated'
 import FAQAccordion, { type FAQ } from '@/components/sections/FAQAccordion'
+import { faqMinimumTerm, faqOutsideVictoria } from '@/lib/ndis-faqs'
 
 export const metadata: Metadata = {
   title: 'Ongoing NDIS Compliance Support | CollabEdge Solutions',
@@ -157,6 +158,8 @@ const faqs: FAQ[] = [
     q: 'Do I need to change my software?',
     a: 'No. We start with the Microsoft 365 or Google Workspace tools you already have. After your assessment we may suggest consolidating tools, always with data privacy in mind, and the decision is yours.',
   },
+  faqMinimumTerm,
+  faqOutsideVictoria,
   {
     q: 'How do we get started?',
     a: 'Book a free 30 minute conversation. We will talk about where you are today, then agree an assessment and a monthly commitment that suits your organisation.',
