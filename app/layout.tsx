@@ -16,6 +16,7 @@ const inter = Inter({
 const orgSchema = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
+  "@id": "https://www.collabedgesolutions.com.au/#organization",
   name: "CollabEdge Solutions",
   alternateName: ["Hurtis CollabEdge Solutions"],
   identifier: {
@@ -36,14 +37,18 @@ const orgSchema = {
   },
   telephone: "+61426464442",
   areaServed: [
-    { "@type": "AdministrativeArea", name: "Wyndham, Victoria" },
+    { "@type": "AdministrativeArea", name: "City of Wyndham, Victoria" },
     { "@type": "City", name: "Melbourne" },
     { "@type": "City", name: "Geelong" },
     { "@type": "City", name: "Geelong West" },
+    { "@type": "City", name: "Werribee" },
     { "@type": "City", name: "Point Cook" },
+    { "@type": "City", name: "Tarneit" },
     { "@type": "City", name: "Truganina" },
-    { "@type": "City", name: "Wyndham Vale" },
     { "@type": "City", name: "Hoppers Crossing" },
+    { "@type": "City", name: "Wyndham Vale" },
+    { "@type": "City", name: "Manor Lakes" },
+    { "@type": "City", name: "Williams Landing" },
     { "@type": "Country", name: "Australia" },
     { "@type": "Place", name: "Asia Pacific" },
   ],

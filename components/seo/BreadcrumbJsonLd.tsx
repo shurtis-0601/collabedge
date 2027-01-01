@@ -51,6 +51,7 @@ const TRAILS: Record<string, Crumb[]> = {
   '/case-studies/enhance-ability-services': [HOME, CASES, ['Enhance Ability Services', '/case-studies/enhance-ability-services']],
   '/ai-automation': [HOME, ['AI and Automation', '/ai-automation']],
   '/contact': [HOME, ['Contact', '/contact']],
+  '/ndis-compliance-wyndham': [HOME, SERVICES, ['NDIS Providers in Wyndham', '/ndis-compliance-wyndham']],
 }
 
 export default function BreadcrumbJsonLd() {

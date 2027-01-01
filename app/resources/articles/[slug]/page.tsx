@@ -172,8 +172,49 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
   const today = new Date().toISOString().slice(0, 10)
   if (article.date > today) notFound()
 
+  const articleUrl = `https://www.collabedgesolutions.com.au/resources/articles/${article.slug}`
+  const articleSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: article.title,
+    description: article.description,
+    datePublished: article.date,
+    dateModified: article.updated ?? article.date,
+    url: articleUrl,
+    mainEntityOfPage: articleUrl,
+    image: `https://www.collabedgesolutions.com.au${article.thumbnail.src}`,
+    author: {
+      '@type': 'Person',
+      name: article.author,
+      url: 'https://www.collabedgesolutions.com.au/about/sinclair-hurtis',
+    },
+    publisher: { '@id': 'https://www.collabedgesolutions.com.au/#organization' },
+  }
+  const faqSchema =
+    article.faqs && article.faqs.length > 0
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: article.faqs.map((faq) => ({
+            '@type': 'Question',
+            name: faq.q,
+            acceptedAnswer: { '@type': 'Answer', text: faq.a },
+          })),
+        }
+      : null
+
   return (
     <article className="bg-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+      />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
       {/* Header */}
       <header className="bg-navy py-14 px-5 sm:px-10">
         <div className="max-w-[760px] mx-auto">

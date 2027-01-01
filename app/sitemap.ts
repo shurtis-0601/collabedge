@@ -46,6 +46,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/about/magdalena-paczkowska', priority: 0.5, changeFrequency: 'monthly', lastModified: '2026-10-29' },
     { path: '/case-studies', priority: 0.6, changeFrequency: 'monthly' },
     { path: '/case-studies/enhance-ability-services', priority: 0.5, changeFrequency: 'monthly' },
+    { path: '/ndis-compliance-wyndham', priority: 0.8, changeFrequency: 'monthly', lastModified: '2027-01-01' },
     { path: '/campaigns/get-your-house-in-order', priority: 0.8, changeFrequency: 'monthly', lastModified: '2026-12-30' },
     { path: '/appt', priority: 0.6, changeFrequency: 'monthly', lastModified: '2026-10-29' },
     { path: '/contact', priority: 0.6, changeFrequency: 'monthly', lastModified: '2026-10-29' },

@@ -28,12 +28,13 @@ const schema = {
   url: 'https://www.collabedgesolutions.com.au/contact',
   mainEntity: {
     '@type': 'ProfessionalService',
+    '@id': 'https://www.collabedgesolutions.com.au/#organization',
     name: 'CollabEdge Solutions',
     telephone: '+61426464442',
     email: 'sinclair@collabedgesolutions.com.au',
     address: {
       '@type': 'PostalAddress',
-      addressLocality: 'Melbourne',
+      addressLocality: 'Wyndham',
       addressRegion: 'VIC',
       addressCountry: 'AU',
     },
@@ -122,7 +123,7 @@ export default function ContactPage() {
                 <div className="w-8 h-8 rounded-full bg-gold/10 flex items-center justify-center flex-shrink-0">
                   <MapPin size={14} className="text-gold" />
                 </div>
-                Melbourne, VIC, Australia
+                Wyndham, VIC, Australia
               </div>
             </div>
           </FadeIn>

@@ -25,6 +25,7 @@
 - [AI Advisory](https://www.collabedgesolutions.com.au/services/ai-advisory): honest advice on where AI fits, what to automate and what to leave alone.
 - [Digital Services](https://www.collabedgesolutions.com.au/services/digital): websites (Care Plans from $89 plus GST a month), AI agents, CRM automation and data analytics for small businesses.
 - [Data Analytics](https://www.collabedgesolutions.com.au/services/analytics): analytics for allied health, property technology and retail. Data Map and Gap from $1,500 plus GST.
+- [NDIS providers in Wyndham](https://www.collabedgesolutions.com.au/ndis-compliance-wyndham): local page for NDIS providers in the City of Wyndham (Werribee, Point Cook, Tarneit, Truganina, Hoppers Crossing, Wyndham Vale, Manor Lakes, Williams Landing). Registration, audit preparation, SIL and Managed Services, with a free 30 minute conversation.
 - [Partner Solutions](https://www.collabedgesolutions.com.au/services/partner-solutions): enterprise technology through SHIELD (Sekunce), Dynamic Netsoft, Property Automate and NewGen Consulting.
 
 ## People and proof
@@ -38,6 +39,9 @@
 
 - [Products](https://www.collabedgesolutions.com.au/products): tools for NDIS providers, including MedPrivacy (external site) and funding tracking.
 - [Resources and articles](https://www.collabedgesolutions.com.au/resources): guides on NDIS compliance, AI, data and productivity.
+- [Can NDIS providers use AI for case notes and incident reports?](https://www.collabedgesolutions.com.au/resources/articles/ndis-ai-case-notes-incident-reports): yes, if identifying details are removed before anything reaches an AI tool and a person reviews every draft. What the NDIS Commission and OAIC expect, and a safe workflow.
+- [Do NDIS providers need an AI policy?](https://www.collabedgesolutions.com.au/resources/articles/do-ndis-providers-need-an-ai-policy): if anyone in the organisation uses AI, yes. What Australian guidance says, what the policy should cover, and the Privacy Act automated decision making rule from 10 December 2026.
+- [AI and NDIS documentation: what is safe, what is risky](https://www.collabedgesolutions.com.au/resources/articles/ndis-ai-documentation-safe-risky-what-works-2026): the privacy risk of public AI tools and a de-identification workflow that protects participant data.
 - [Downloads](https://www.collabedgesolutions.com.au/resources/downloads)
 
 ## Optional
